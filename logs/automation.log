@@ -1,0 +1,2049 @@
+2025-09-15 13:57:52,897 - core.config_manager - INFO - 配置文件不存在，使用默认配置
+2025-09-15 13:57:52,912 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-15 13:57:52,917 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-15 13:57:52,917 - core.app_controller - INFO - 成功创建任务: 登录任务 (类型: login_sequence)
+2025-09-15 13:57:52,917 - core.task_system - INFO - 注册任务: 登录任务
+2025-09-15 13:57:52,918 - core.app_controller - INFO - 成功创建任务: 签到任务 (类型: checkin_sequence)
+2025-09-15 13:57:52,918 - core.task_system - INFO - 注册任务: 签到任务
+2025-09-15 13:57:52,918 - core.task_factory - ERROR - 创建任务失败 自定义点击任务示例: template_click任务缺少template_path参数
+2025-09-15 13:57:52,918 - core.app_controller - ERROR - 创建任务失败: 自定义点击任务示例
+2025-09-15 13:57:52,918 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-15 13:58:16,478 - core.app_controller - INFO - 应用程序已清理
+2025-09-15 14:18:12,840 - core.config_manager - INFO - 成功加载配置: config\automation_config.json
+2025-09-15 14:18:12,842 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-15 14:18:12,842 - core.app_controller - INFO - 成功创建任务: 登录任务 (类型: login_sequence)
+2025-09-15 14:18:12,842 - core.task_system - INFO - 注册任务: 登录任务
+2025-09-15 14:18:12,843 - core.app_controller - INFO - 成功创建任务: 签到任务 (类型: checkin_sequence)
+2025-09-15 14:18:12,843 - core.task_system - INFO - 注册任务: 签到任务
+2025-09-15 14:18:12,843 - core.task_factory - ERROR - 创建任务失败 自定义点击任务示例: template_click任务缺少template_path参数
+2025-09-15 14:18:12,843 - core.app_controller - ERROR - 创建任务失败: 自定义点击任务示例
+2025-09-15 14:18:12,843 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-15 14:18:36,150 - core.task_system.SequenceTask - INFO - 开始执行任务: 签到任务
+2025-09-15 14:18:36,150 - core.task_system.SequenceTask - INFO - 执行子任务 1/5: 确认主页面
+2025-09-15 14:18:36,150 - core.task_system.WaitForTemplateTask - INFO - 开始执行任务: 确认主页面
+2025-09-15 14:18:36,290 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:36,914 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:37,547 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:38,179 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:38,815 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:39,450 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:40,078 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:40,698 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:41,330 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:41,948 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:42,581 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:42,868 - core.task_system - INFO - 禁用任务: 签到任务
+2025-09-15 14:18:42,869 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-15 14:18:43,200 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:43,846 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:44,466 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:45,096 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:45,714 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\main_menu_indicator.png
+2025-09-15 14:18:46,216 - core.task_system.WaitForTemplateTask - INFO - 任务完成: 确认主页面, 状态: timeout, 耗时: 10.07s
+2025-09-15 14:18:46,216 - core.task_system.SequenceTask - INFO - 执行子任务 2/5: 点击签到入口
+2025-09-15 14:18:46,217 - core.task_system.TemplateClickTask - INFO - 开始执行任务: 点击签到入口
+2025-09-15 14:18:46,347 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\checkin_entry.png
+2025-09-15 14:18:47,483 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\checkin_entry.png
+2025-09-15 14:18:48,227 - core.task_system.SequenceTask - INFO - 开始执行任务: 登录任务
+2025-09-15 14:18:48,228 - core.task_system.SequenceTask - INFO - 执行子任务 1/3: 等待登录页面
+2025-09-15 14:18:48,228 - core.task_system.WaitForTemplateTask - INFO - 开始执行任务: 等待登录页面
+2025-09-15 14:18:48,348 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:48,615 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\checkin_entry.png
+2025-09-15 14:18:48,616 - core.task_system.TemplateClickTask - INFO - 任务完成: 点击签到入口, 状态: failed, 耗时: 2.40s
+2025-09-15 14:18:48,616 - core.task_system.SequenceTask - INFO - 任务完成: 签到任务, 状态: failed, 耗时: 12.47s
+2025-09-15 14:18:48,964 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:49,582 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:50,213 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:50,832 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:51,468 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:52,098 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:52,732 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:53,363 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:53,982 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:54,617 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:55,246 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:55,874 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:56,499 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:57,132 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:57,766 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:58,397 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:59,013 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:18:59,633 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:00,264 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:00,881 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:01,533 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:02,165 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:02,806 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:03,429 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:04,050 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:04,682 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:04,744 - core.app_controller - INFO - 应用程序已清理
+2025-09-15 14:19:38,541 - core.config_manager - INFO - 成功加载配置: config\automation_config.json
+2025-09-15 14:19:38,543 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-15 14:19:38,544 - core.app_controller - INFO - 成功创建任务: 登录任务 (类型: login_sequence)
+2025-09-15 14:19:38,544 - core.task_system - INFO - 注册任务: 登录任务
+2025-09-15 14:19:38,544 - core.app_controller - INFO - 成功创建任务: 签到任务 (类型: checkin_sequence)
+2025-09-15 14:19:38,544 - core.task_system - INFO - 注册任务: 签到任务
+2025-09-15 14:19:38,544 - core.task_factory - ERROR - 创建任务失败 自定义点击任务示例: template_click任务缺少template_path参数
+2025-09-15 14:19:38,544 - core.app_controller - ERROR - 创建任务失败: 自定义点击任务示例
+2025-09-15 14:19:38,544 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-15 14:19:52,291 - core.task_system.SequenceTask - INFO - 开始执行任务: 登录任务
+2025-09-15 14:19:52,291 - core.task_system.SequenceTask - INFO - 执行子任务 1/3: 等待登录页面
+2025-09-15 14:19:52,291 - core.task_system.WaitForTemplateTask - INFO - 开始执行任务: 等待登录页面
+2025-09-15 14:19:52,425 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:53,047 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:53,665 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:54,300 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:54,932 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:55,567 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:56,197 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:56,815 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:57,448 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:58,065 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:58,700 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:59,331 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:19:59,949 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:20:00,583 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:20:01,215 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:20:01,830 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:20:02,467 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:20:03,097 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:20:03,733 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:20:04,369 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:20:04,563 - core.app_controller - INFO - 应用程序已清理
+2025-09-15 14:22:48,584 - core.config_manager - INFO - 成功加载配置: config\automation_config.json
+2025-09-15 14:22:48,586 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-15 14:22:48,587 - core.app_controller - INFO - 成功创建任务: 登录任务 (类型: login_sequence)
+2025-09-15 14:22:48,587 - core.task_system - INFO - 注册任务: 登录任务
+2025-09-15 14:22:48,587 - core.app_controller - INFO - 成功创建任务: 签到任务 (类型: checkin_sequence)
+2025-09-15 14:22:48,587 - core.task_system - INFO - 注册任务: 签到任务
+2025-09-15 14:22:48,587 - core.task_factory - ERROR - 创建任务失败 自定义点击任务示例: template_click任务缺少template_path参数
+2025-09-15 14:22:48,588 - core.app_controller - ERROR - 创建任务失败: 自定义点击任务示例
+2025-09-15 14:22:48,588 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-15 14:22:53,873 - core.task_system.SequenceTask - INFO - 开始执行任务: 登录任务
+2025-09-15 14:22:53,874 - core.task_system.SequenceTask - INFO - 执行子任务 1/3: 等待登录页面
+2025-09-15 14:22:53,874 - core.task_system.WaitForTemplateTask - INFO - 开始执行任务: 等待登录页面
+2025-09-15 14:22:54,008 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:22:54,633 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:22:55,264 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:22:55,881 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:22:56,497 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:22:57,116 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:22:57,747 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:22:58,367 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:22:58,997 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:22:59,617 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:00,248 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:00,866 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:01,501 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:02,132 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:02,773 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:03,401 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:04,046 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:04,547 - core.automation_tool.WindowManager - WARNING - 激活窗口失败: Error code from Windows: 0 - 操作成功完成。
+2025-09-15 14:23:04,569 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:05,071 - core.automation_tool.WindowManager - WARNING - 激活窗口失败: Error code from Windows: 0 - 操作成功完成。
+2025-09-15 14:23:05,097 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:05,598 - core.automation_tool.WindowManager - WARNING - 激活窗口失败: Error code from Windows: 0 - 操作成功完成。
+2025-09-15 14:23:05,617 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:06,119 - core.automation_tool.WindowManager - WARNING - 激活窗口失败: Error code from Windows: 0 - 操作成功完成。
+2025-09-15 14:23:06,148 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:06,649 - core.automation_tool.WindowManager - WARNING - 激活窗口失败: Error code from Windows: 0 - 操作成功完成。
+2025-09-15 14:23:06,666 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:07,170 - core.automation_tool.WindowManager - WARNING - 激活窗口失败: Error code from Windows: 0 - 操作成功完成。
+2025-09-15 14:23:07,199 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:07,700 - core.automation_tool.WindowManager - WARNING - 激活窗口失败: Error code from Windows: 0 - 操作成功完成。
+2025-09-15 14:23:07,731 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:08,234 - core.automation_tool.WindowManager - WARNING - 激活窗口失败: Error code from Windows: 0 - 操作成功完成。
+2025-09-15 14:23:08,249 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:08,750 - core.automation_tool.WindowManager - WARNING - 激活窗口失败: Error code from Windows: 0 - 操作成功完成。
+2025-09-15 14:23:08,769 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:09,402 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:10,049 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:10,682 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:11,317 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:11,947 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:12,570 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:13,197 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:13,814 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 14:23:14,316 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: GM13
+2025-09-15 14:23:14,817 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: GM13
+2025-09-15 14:23:15,318 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: GM13
+2025-09-15 14:23:15,820 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: GM13
+2025-09-15 14:23:16,334 - core.app_controller - INFO - 应用程序已清理
+2025-09-15 16:51:54,206 - core.config_manager - INFO - 成功加载配置: config\automation_config.json
+2025-09-15 16:51:54,208 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-15 16:51:54,209 - core.app_controller - INFO - 成功创建任务: 登录任务 (类型: login_sequence)
+2025-09-15 16:51:54,209 - core.task_system - INFO - 注册任务: 登录任务
+2025-09-15 16:51:54,209 - core.app_controller - INFO - 成功创建任务: 签到任务 (类型: checkin_sequence)
+2025-09-15 16:51:54,209 - core.task_system - INFO - 注册任务: 签到任务
+2025-09-15 16:51:54,209 - core.task_factory - ERROR - 创建任务失败 自定义点击任务示例: template_click任务缺少template_path参数
+2025-09-15 16:51:54,210 - core.app_controller - ERROR - 创建任务失败: 自定义点击任务示例
+2025-09-15 16:51:54,210 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-15 16:52:17,843 - core.task_system.SequenceTask - INFO - 开始执行任务: 登录任务
+2025-09-15 16:52:17,843 - core.task_system.SequenceTask - INFO - 执行子任务 1/3: 等待登录页面
+2025-09-15 16:52:17,843 - core.task_system.WaitForTemplateTask - INFO - 开始执行任务: 等待登录页面
+2025-09-15 16:52:17,972 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:18,597 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:19,231 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:19,866 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:20,497 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:21,113 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:21,730 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:22,349 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:22,980 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:23,598 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:24,232 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:24,864 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:25,483 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:26,113 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:26,748 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates\login_page_indicator.png
+2025-09-15 16:52:27,226 - core.app_controller - INFO - 应用程序已清理
+2025-09-15 17:08:21,924 - core.config_manager - INFO - 成功加载配置: config\automation_config.json
+2025-09-15 17:08:21,926 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-15 17:08:21,926 - core.app_controller - INFO - 成功创建任务: 登录任务 (类型: login_sequence)
+2025-09-15 17:08:21,926 - core.task_system - INFO - 注册任务: 登录任务
+2025-09-15 17:08:21,926 - core.app_controller - INFO - 成功创建任务: 签到任务 (类型: checkin_sequence)
+2025-09-15 17:08:21,926 - core.task_system - INFO - 注册任务: 签到任务
+2025-09-15 17:08:21,927 - core.app_controller - INFO - 成功创建任务: 自定义点击任务示例 (类型: template_click)
+2025-09-15 17:08:21,927 - core.task_system - INFO - 注册任务: 自定义点击任务示例
+2025-09-15 17:08:21,927 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-15 17:08:38,401 - core.task_system.SequenceTask - INFO - 开始执行任务: 登录任务
+2025-09-15 17:08:38,401 - core.task_system.SequenceTask - INFO - 执行子任务 1/3: 等待登录页面
+2025-09-15 17:08:38,401 - core.task_system.WaitForTemplateTask - INFO - 开始执行任务: 等待登录页面
+2025-09-15 17:08:39,161 - core.task_system.WaitForTemplateTask - INFO - 任务完成: 等待登录页面, 状态: success, 耗时: 0.76s
+2025-09-15 17:08:39,161 - core.task_system.SequenceTask - INFO - 执行子任务 2/3: 点击登录按钮
+2025-09-15 17:08:39,163 - core.task_system.TemplateClickTask - INFO - 开始执行任务: 点击登录按钮
+2025-09-15 17:08:39,596 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates\Login\login_button.png, 匹配度: 1.000
+2025-09-15 17:08:39,850 - core.task_system.TemplateClickTask - INFO - 任务完成: 点击登录按钮, 状态: success, 耗时: 0.69s
+2025-09-15 17:08:39,850 - core.task_system.SequenceTask - INFO - 执行子任务 3/3: 等待主页面
+2025-09-15 17:08:39,850 - core.task_system.WaitForTemplateTask - INFO - 开始执行任务: 等待主页面
+2025-09-15 17:09:10,269 - core.task_system.WaitForTemplateTask - INFO - 任务完成: 等待主页面, 状态: timeout, 耗时: 30.42s
+2025-09-15 17:09:10,269 - core.task_system.SequenceTask - INFO - 任务完成: 登录任务, 状态: success, 耗时: 31.87s
+2025-09-15 17:09:45,968 - core.app_controller - INFO - 应用程序已清理
+2025-09-15 17:22:58,889 - core.config_manager - INFO - 成功加载配置: config\automation_config.json
+2025-09-15 17:22:58,902 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-15 17:22:58,903 - core.app_controller - INFO - 成功创建任务: 登录任务 (类型: login_sequence)
+2025-09-15 17:22:58,903 - core.task_system - INFO - 注册任务: 登录任务
+2025-09-15 17:22:58,903 - core.app_controller - INFO - 成功创建任务: 签到任务 (类型: checkin_sequence)
+2025-09-15 17:22:58,903 - core.task_system - INFO - 注册任务: 签到任务
+2025-09-15 17:22:58,903 - core.app_controller - INFO - 成功创建任务: 自定义点击任务示例 (类型: template_click)
+2025-09-15 17:22:58,903 - core.task_system - INFO - 注册任务: 自定义点击任务示例
+2025-09-15 17:22:58,904 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-15 17:23:10,536 - core.app_controller - INFO - 开始执行周期 #1
+2025-09-15 17:23:10,536 - core.app_controller - INFO - 自动化程序已启动
+2025-09-15 17:23:10,550 - core.task_system.SequenceTask - INFO - 开始执行任务: 登录任务
+2025-09-15 17:23:10,551 - core.task_system.SequenceTask - INFO - 执行子任务 1/3: 等待登录页面
+2025-09-15 17:23:10,551 - core.task_system.WaitForTemplateTask - INFO - 开始执行任务: 等待登录页面
+2025-09-15 17:23:11,314 - core.task_system.WaitForTemplateTask - INFO - 任务完成: 等待登录页面, 状态: success, 耗时: 0.76s
+2025-09-15 17:23:11,314 - core.task_system.SequenceTask - INFO - 执行子任务 2/3: 点击登录按钮
+2025-09-15 17:23:11,314 - core.task_system.TemplateClickTask - INFO - 开始执行任务: 点击登录按钮
+2025-09-15 17:23:12,063 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates\Login\login_button.png, 匹配度: 1.000
+2025-09-15 17:23:12,209 - core.task_system.TemplateClickTask - INFO - 任务完成: 点击登录按钮, 状态: success, 耗时: 0.90s
+2025-09-15 17:23:12,210 - core.task_system.SequenceTask - INFO - 执行子任务 3/3: 等待主页面
+2025-09-15 17:23:12,211 - core.task_system.WaitForTemplateTask - INFO - 开始执行任务: 等待主页面
+2025-09-15 17:23:12,986 - core.task_system.WaitForTemplateTask - INFO - 任务完成: 等待主页面, 状态: success, 耗时: 0.78s
+2025-09-15 17:23:12,986 - core.task_system.SequenceTask - INFO - 任务完成: 登录任务, 状态: success, 耗时: 2.44s
+2025-09-15 17:23:12,987 - core.app_controller - INFO - 周期 #1 完成: 1/1 任务成功
+2025-09-15 17:28:11,091 - core.app_controller - INFO - 开始执行周期 #2
+2025-09-15 17:28:11,092 - core.app_controller - WARNING - 目标窗口不可用，跳过本次执行
+2025-09-15 17:33:11,200 - core.app_controller - INFO - 开始执行周期 #3
+2025-09-15 17:33:11,204 - core.app_controller - WARNING - 目标窗口不可用，跳过本次执行
+2025-09-15 17:38:11,318 - core.app_controller - INFO - 开始执行周期 #4
+2025-09-15 17:38:11,319 - core.app_controller - WARNING - 目标窗口不可用，跳过本次执行
+2025-09-15 17:43:11,419 - core.app_controller - INFO - 开始执行周期 #5
+2025-09-15 17:43:11,420 - core.app_controller - WARNING - 目标窗口不可用，跳过本次执行
+2025-09-15 17:48:11,525 - core.app_controller - INFO - 开始执行周期 #6
+2025-09-15 17:48:11,525 - core.app_controller - WARNING - 目标窗口不可用，跳过本次执行
+2025-09-15 17:53:11,627 - core.app_controller - INFO - 开始执行周期 #7
+2025-09-15 17:53:11,628 - core.app_controller - WARNING - 目标窗口不可用，跳过本次执行
+2025-09-15 17:53:49,396 - core.task_system - INFO - 停止任务执行
+2025-09-15 17:53:49,642 - core.app_controller - INFO - 自动化程序已停止
+2025-09-15 17:53:49,645 - core.app_controller - INFO - 应用程序已清理
+2025-09-16 17:38:20,497 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-16 17:38:20,498 - core.config_manager - INFO - 加载任务: 竞技场收菜 (来源: arena_daily_reward.json)
+2025-09-16 17:38:20,498 - core.config_manager - INFO - 加载任务: 基地挂机奖励 (来源: base_defense_reward.json)
+2025-09-16 17:38:20,499 - core.config_manager - INFO - 加载任务: 每日普通商店 (来源: daily_normal_shop.json)
+2025-09-16 17:38:20,499 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-16 17:38:20,500 - core.config_manager - INFO - 加载任务: 派遣任务 (来源: dispatch.json)
+2025-09-16 17:38:20,500 - core.config_manager - INFO - 加载任务: 模拟室战斗 (来源: simulation_room.json)
+2025-09-16 17:38:20,500 - core.config_manager - INFO - 成功加载配置: 5 个任务
+2025-09-16 17:38:20,502 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-16 17:38:20,502 - core.task_factory - ERROR - 创建任务失败 竞技场收菜: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:38:20,502 - core.app_controller - ERROR - 创建任务失败: 竞技场收菜
+2025-09-16 17:38:20,502 - core.task_factory - ERROR - 创建任务失败 基地挂机奖励: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:38:20,502 - core.app_controller - ERROR - 创建任务失败: 基地挂机奖励
+2025-09-16 17:38:20,503 - core.task_factory - ERROR - 创建任务失败 每日普通商店: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:38:20,503 - core.app_controller - ERROR - 创建任务失败: 每日普通商店
+2025-09-16 17:38:20,503 - core.task_factory - ERROR - 创建任务失败 派遣任务: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:38:20,503 - core.app_controller - ERROR - 创建任务失败: 派遣任务
+2025-09-16 17:38:20,503 - core.task_factory - ERROR - 创建任务失败 模拟室战斗: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:38:20,503 - core.app_controller - ERROR - 创建任务失败: 模拟室战斗
+2025-09-16 17:38:20,504 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-16 17:38:27,090 - core.app_controller - INFO - 应用程序已清理
+2025-09-16 17:39:20,222 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-16 17:39:20,223 - core.config_manager - INFO - 加载任务: 竞技场收菜 (来源: arena_daily_reward.json)
+2025-09-16 17:39:20,223 - core.config_manager - INFO - 加载任务: 基地挂机奖励 (来源: base_defense_reward.json)
+2025-09-16 17:39:20,224 - core.config_manager - INFO - 加载任务: 每日普通商店 (来源: daily_normal_shop.json)
+2025-09-16 17:39:20,224 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-16 17:39:20,224 - core.config_manager - INFO - 加载任务: 派遣任务 (来源: dispatch.json)
+2025-09-16 17:39:20,225 - core.config_manager - INFO - 加载任务: 模拟室战斗 (来源: simulation_room.json)
+2025-09-16 17:39:20,225 - core.config_manager - INFO - 成功加载配置: 5 个任务
+2025-09-16 17:39:20,226 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-16 17:39:20,227 - core.task_factory - ERROR - 创建任务失败 竞技场收菜: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:39:20,227 - core.app_controller - ERROR - 创建任务失败: 竞技场收菜
+2025-09-16 17:39:20,227 - core.task_factory - ERROR - 创建任务失败 基地挂机奖励: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:39:20,227 - core.app_controller - ERROR - 创建任务失败: 基地挂机奖励
+2025-09-16 17:39:20,227 - core.task_factory - ERROR - 创建任务失败 每日普通商店: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:39:20,227 - core.app_controller - ERROR - 创建任务失败: 每日普通商店
+2025-09-16 17:39:20,227 - core.task_factory - ERROR - 创建任务失败 派遣任务: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:39:20,227 - core.app_controller - ERROR - 创建任务失败: 派遣任务
+2025-09-16 17:39:20,228 - core.task_factory - ERROR - 创建任务失败 模拟室战斗: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:39:20,228 - core.app_controller - ERROR - 创建任务失败: 模拟室战斗
+2025-09-16 17:39:20,228 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-16 17:39:22,433 - core.app_controller - INFO - 应用程序已清理
+2025-09-16 17:41:47,850 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-16 17:41:47,850 - core.config_manager - INFO - 加载任务: 竞技场收菜 (来源: arena_daily_reward.json)
+2025-09-16 17:41:47,851 - core.config_manager - INFO - 加载任务: 基地挂机奖励 (来源: base_defense_reward.json)
+2025-09-16 17:41:47,852 - core.config_manager - INFO - 加载任务: 每日普通商店 (来源: daily_normal_shop.json)
+2025-09-16 17:41:47,852 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-16 17:41:47,852 - core.config_manager - INFO - 加载任务: 派遣任务 (来源: dispatch.json)
+2025-09-16 17:41:47,853 - core.config_manager - INFO - 加载任务: 模拟室战斗 (来源: simulation_room.json)
+2025-09-16 17:41:47,853 - core.config_manager - INFO - 成功加载配置: 5 个任务
+2025-09-16 17:41:47,854 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-16 17:41:47,855 - core.task_factory - ERROR - 创建任务失败 竞技场收菜: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:41:47,855 - core.app_controller - ERROR - 创建任务失败: 竞技场收菜
+2025-09-16 17:41:47,855 - core.task_factory - ERROR - 创建任务失败 基地挂机奖励: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:41:47,855 - core.app_controller - ERROR - 创建任务失败: 基地挂机奖励
+2025-09-16 17:41:47,855 - core.task_factory - ERROR - 创建任务失败 每日普通商店: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:41:47,855 - core.app_controller - ERROR - 创建任务失败: 每日普通商店
+2025-09-16 17:41:47,855 - core.task_factory - ERROR - 创建任务失败 派遣任务: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:41:47,856 - core.app_controller - ERROR - 创建任务失败: 派遣任务
+2025-09-16 17:41:47,856 - core.task_factory - ERROR - 创建任务失败 模拟室战斗: BaseTask.__init__() got an unexpected keyword argument 'template_dir'
+2025-09-16 17:41:47,856 - core.app_controller - ERROR - 创建任务失败: 模拟室战斗
+2025-09-16 17:41:47,856 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-16 17:41:52,547 - core.app_controller - INFO - 应用程序已清理
+2025-09-16 17:45:34,947 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-16 17:45:34,948 - core.config_manager - INFO - 加载任务: 竞技场收菜 (来源: arena_daily_reward.json)
+2025-09-16 17:45:34,948 - core.config_manager - INFO - 加载任务: 基地挂机奖励 (来源: base_defense_reward.json)
+2025-09-16 17:45:34,949 - core.config_manager - INFO - 加载任务: 每日普通商店 (来源: daily_normal_shop.json)
+2025-09-16 17:45:34,949 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-16 17:45:34,949 - core.config_manager - INFO - 加载任务: 派遣任务 (来源: dispatch.json)
+2025-09-16 17:45:34,950 - core.config_manager - INFO - 加载任务: 模拟室战斗 (来源: simulation_room.json)
+2025-09-16 17:45:34,950 - core.config_manager - INFO - 成功加载配置: 5 个任务
+2025-09-16 17:45:34,952 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-16 17:45:34,952 - core.app_controller - INFO - 成功创建任务: 竞技场收菜 (类型: behavior_tree)
+2025-09-16 17:45:34,952 - core.task_system - INFO - 注册任务: 竞技场收菜
+2025-09-16 17:45:34,953 - core.app_controller - INFO - 成功创建任务: 基地挂机奖励 (类型: behavior_tree)
+2025-09-16 17:45:34,953 - core.task_system - INFO - 注册任务: 基地挂机奖励
+2025-09-16 17:45:34,953 - core.app_controller - INFO - 成功创建任务: 每日普通商店 (类型: behavior_tree)
+2025-09-16 17:45:34,953 - core.task_system - INFO - 注册任务: 每日普通商店
+2025-09-16 17:45:34,953 - core.app_controller - INFO - 成功创建任务: 派遣任务 (类型: behavior_tree)
+2025-09-16 17:45:34,953 - core.task_system - INFO - 注册任务: 派遣任务
+2025-09-16 17:45:34,954 - core.app_controller - INFO - 成功创建任务: 模拟室战斗 (类型: behavior_tree)
+2025-09-16 17:45:34,954 - core.task_system - INFO - 注册任务: 模拟室战斗
+2025-09-16 17:45:34,954 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-16 17:45:55,897 - core.app_controller - INFO - 应用程序已清理
+2025-09-17 00:08:49,989 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-17 00:08:49,990 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-17 00:08:49,990 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-17 00:08:49,990 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-17 00:08:49,993 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-17 00:08:49,993 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-17 00:08:49,993 - core.task_system - INFO - 注册任务: 登录
+2025-09-17 00:08:49,993 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-17 00:08:56,532 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-17 00:08:56,532 - core.app_controller - INFO - 窗口标题已更新: GM
+2025-09-17 00:09:02,395 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-17 00:09:02,396 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-17 00:09:04,871 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 2.47s
+2025-09-17 00:09:04,871 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 2.48s
+2025-09-17 00:09:40,748 - core.app_controller - INFO - 应用程序已清理
+2025-09-17 00:11:08,908 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-17 00:11:08,909 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-17 00:11:08,910 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-17 00:11:08,910 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-17 00:11:08,910 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-17 00:11:08,912 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-17 00:11:08,913 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-17 00:11:08,913 - core.task_system - INFO - 注册任务: 登录
+2025-09-17 00:11:08,913 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-17 00:11:18,068 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-17 00:11:18,068 - core.app_controller - INFO - 窗口标题已更新: GM
+2025-09-17 00:11:29,557 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-17 00:11:29,558 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-17 00:11:30,902 - core.behavior_tree.WaitForTemplateNode - INFO - 找到模板: templates/Login/login_page_indicator.png
+2025-09-17 00:11:32,026 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 2.47s
+2025-09-17 00:11:32,026 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 2.47s
+2025-09-17 00:11:40,668 - core.app_controller - INFO - 应用程序已清理
+2025-09-17 00:12:03,392 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-17 00:12:03,392 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-17 00:12:03,393 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-17 00:12:03,393 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-17 00:12:03,393 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-17 00:12:03,395 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-17 00:12:03,396 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-17 00:12:03,396 - core.task_system - INFO - 注册任务: 登录
+2025-09-17 00:12:03,396 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-17 00:12:11,934 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-17 00:12:11,934 - core.app_controller - INFO - 窗口标题已更新: GM
+2025-09-17 00:12:20,215 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-17 00:12:20,216 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-17 00:12:22,660 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 2.44s
+2025-09-17 00:12:22,660 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 2.44s
+2025-09-17 00:13:28,104 - core.app_controller - INFO - 应用程序已清理
+2025-09-17 00:13:31,500 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-17 00:13:31,501 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-17 00:13:31,501 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-17 00:13:31,502 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-17 00:13:31,502 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-17 00:13:31,505 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-17 00:13:31,505 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-17 00:13:31,506 - core.task_system - INFO - 注册任务: 登录
+2025-09-17 00:13:31,506 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-17 00:13:38,341 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-17 00:13:38,342 - core.app_controller - INFO - 窗口标题已更新: GM
+2025-09-17 00:13:41,616 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-17 00:13:41,617 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-17 00:13:44,082 - core.automation_tool.GameAutomationTool - INFO - 未找到目标: templates/Login/login_button.png
+2025-09-17 00:13:44,083 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 2.47s
+2025-09-17 00:13:44,083 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 2.47s
+2025-09-17 00:17:04,722 - core.app_controller - INFO - 应用程序已清理
+2025-09-17 00:17:05,298 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-17 00:17:05,298 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-17 00:17:05,298 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-17 00:17:05,299 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-17 00:17:05,299 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-17 00:17:05,302 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-17 00:17:05,303 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-17 00:17:05,303 - core.task_system - INFO - 注册任务: 登录
+2025-09-17 00:17:05,303 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-17 00:17:10,023 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-17 00:17:10,023 - core.app_controller - INFO - 窗口标题已更新: GM
+2025-09-17 00:17:12,110 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-17 00:17:12,110 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-17 00:17:12,319 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.582, 阈值0.85
+2025-09-17 00:17:12,372 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.489, 阈值0.85
+2025-09-17 00:17:12,416 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.456, 阈值0.85
+2025-09-17 00:17:12,472 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.450, 阈值0.85
+2025-09-17 00:17:12,535 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:12,580 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:12,624 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.451, 阈值0.85
+2025-09-17 00:17:12,669 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:12,712 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:12,756 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.453, 阈值0.85
+2025-09-17 00:17:12,810 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.457, 阈值0.85
+2025-09-17 00:17:12,854 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.460, 阈值0.85
+2025-09-17 00:17:12,901 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.448, 阈值0.85
+2025-09-17 00:17:12,956 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:13,013 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:13,066 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.463, 阈值0.85
+2025-09-17 00:17:13,121 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:13,173 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.473, 阈值0.85
+2025-09-17 00:17:13,244 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.496, 阈值0.85
+2025-09-17 00:17:13,303 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:13,357 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.517, 阈值0.85
+2025-09-17 00:17:13,411 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:13,483 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.516, 阈值0.85
+2025-09-17 00:17:13,558 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.535, 阈值0.85
+2025-09-17 00:17:13,615 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.561, 阈值0.85
+2025-09-17 00:17:13,904 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.582, 阈值0.85
+2025-09-17 00:17:13,948 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.489, 阈值0.85
+2025-09-17 00:17:13,992 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.456, 阈值0.85
+2025-09-17 00:17:14,038 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.450, 阈值0.85
+2025-09-17 00:17:14,081 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:14,125 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:14,170 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.451, 阈值0.85
+2025-09-17 00:17:14,213 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:14,256 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:14,297 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.453, 阈值0.85
+2025-09-17 00:17:14,342 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.457, 阈值0.85
+2025-09-17 00:17:14,395 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.460, 阈值0.85
+2025-09-17 00:17:14,441 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.448, 阈值0.85
+2025-09-17 00:17:14,505 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:14,588 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:14,641 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.463, 阈值0.85
+2025-09-17 00:17:14,691 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:14,745 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.473, 阈值0.85
+2025-09-17 00:17:14,805 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.496, 阈值0.85
+2025-09-17 00:17:14,857 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:14,916 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.517, 阈值0.85
+2025-09-17 00:17:14,973 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:15,025 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.516, 阈值0.85
+2025-09-17 00:17:15,078 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.535, 阈值0.85
+2025-09-17 00:17:15,132 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.561, 阈值0.85
+2025-09-17 00:17:15,431 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.582, 阈值0.85
+2025-09-17 00:17:15,487 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.489, 阈值0.85
+2025-09-17 00:17:15,543 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.456, 阈值0.85
+2025-09-17 00:17:15,588 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.450, 阈值0.85
+2025-09-17 00:17:15,639 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:15,683 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:15,727 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.451, 阈值0.85
+2025-09-17 00:17:15,779 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:15,830 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:15,879 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.453, 阈值0.85
+2025-09-17 00:17:15,927 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.457, 阈值0.85
+2025-09-17 00:17:15,978 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.460, 阈值0.85
+2025-09-17 00:17:16,020 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.448, 阈值0.85
+2025-09-17 00:17:16,063 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:16,118 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:16,173 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.463, 阈值0.85
+2025-09-17 00:17:16,227 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:16,283 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.473, 阈值0.85
+2025-09-17 00:17:16,336 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.496, 阈值0.85
+2025-09-17 00:17:16,387 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:16,451 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.517, 阈值0.85
+2025-09-17 00:17:16,531 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:16,585 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.516, 阈值0.85
+2025-09-17 00:17:16,652 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.535, 阈值0.85
+2025-09-17 00:17:16,705 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.561, 阈值0.85
+2025-09-17 00:17:17,009 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.582, 阈值0.85
+2025-09-17 00:17:17,057 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.489, 阈值0.85
+2025-09-17 00:17:17,112 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.456, 阈值0.85
+2025-09-17 00:17:17,158 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.450, 阈值0.85
+2025-09-17 00:17:17,203 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:17,245 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:17,291 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.451, 阈值0.85
+2025-09-17 00:17:17,334 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:17,376 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:17,421 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.453, 阈值0.85
+2025-09-17 00:17:17,475 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.457, 阈值0.85
+2025-09-17 00:17:17,535 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.460, 阈值0.85
+2025-09-17 00:17:17,585 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.448, 阈值0.85
+2025-09-17 00:17:17,630 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:17,694 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:17,755 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.463, 阈值0.85
+2025-09-17 00:17:17,815 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:17,877 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.473, 阈值0.85
+2025-09-17 00:17:17,948 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.496, 阈值0.85
+2025-09-17 00:17:18,011 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:18,069 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.517, 阈值0.85
+2025-09-17 00:17:18,135 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:18,195 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.516, 阈值0.85
+2025-09-17 00:17:18,264 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.535, 阈值0.85
+2025-09-17 00:17:18,336 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.561, 阈值0.85
+2025-09-17 00:17:18,622 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.582, 阈值0.85
+2025-09-17 00:17:18,668 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.489, 阈值0.85
+2025-09-17 00:17:18,713 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.456, 阈值0.85
+2025-09-17 00:17:18,760 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.450, 阈值0.85
+2025-09-17 00:17:18,805 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:18,853 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:18,909 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.451, 阈值0.85
+2025-09-17 00:17:18,963 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:19,006 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:19,050 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.453, 阈值0.85
+2025-09-17 00:17:19,097 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.457, 阈值0.85
+2025-09-17 00:17:19,140 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.460, 阈值0.85
+2025-09-17 00:17:19,185 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.448, 阈值0.85
+2025-09-17 00:17:19,228 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:19,285 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:19,343 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.463, 阈值0.85
+2025-09-17 00:17:19,395 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:19,456 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.473, 阈值0.85
+2025-09-17 00:17:19,558 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.496, 阈值0.85
+2025-09-17 00:17:19,614 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:19,671 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.517, 阈值0.85
+2025-09-17 00:17:19,727 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:19,783 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.516, 阈值0.85
+2025-09-17 00:17:19,839 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.535, 阈值0.85
+2025-09-17 00:17:19,898 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.561, 阈值0.85
+2025-09-17 00:17:20,182 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.582, 阈值0.85
+2025-09-17 00:17:20,228 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.489, 阈值0.85
+2025-09-17 00:17:20,274 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.456, 阈值0.85
+2025-09-17 00:17:20,319 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.450, 阈值0.85
+2025-09-17 00:17:20,362 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:20,406 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:20,456 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.451, 阈值0.85
+2025-09-17 00:17:20,515 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:20,567 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:20,609 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.453, 阈值0.85
+2025-09-17 00:17:20,653 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.457, 阈值0.85
+2025-09-17 00:17:20,697 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.460, 阈值0.85
+2025-09-17 00:17:20,740 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.448, 阈值0.85
+2025-09-17 00:17:20,787 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:20,851 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:20,912 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.463, 阈值0.85
+2025-09-17 00:17:20,966 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:21,020 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.473, 阈值0.85
+2025-09-17 00:17:21,070 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.496, 阈值0.85
+2025-09-17 00:17:21,123 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:21,175 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.517, 阈值0.85
+2025-09-17 00:17:21,229 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:21,282 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.516, 阈值0.85
+2025-09-17 00:17:21,333 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.535, 阈值0.85
+2025-09-17 00:17:21,388 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.561, 阈值0.85
+2025-09-17 00:17:21,677 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.582, 阈值0.85
+2025-09-17 00:17:21,722 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.489, 阈值0.85
+2025-09-17 00:17:21,764 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.456, 阈值0.85
+2025-09-17 00:17:21,812 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.450, 阈值0.85
+2025-09-17 00:17:21,858 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:21,905 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:21,952 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.451, 阈值0.85
+2025-09-17 00:17:22,002 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:22,048 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:22,095 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.453, 阈值0.85
+2025-09-17 00:17:22,138 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.457, 阈值0.85
+2025-09-17 00:17:22,181 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.460, 阈值0.85
+2025-09-17 00:17:22,226 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.448, 阈值0.85
+2025-09-17 00:17:22,270 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:22,333 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:22,383 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.463, 阈值0.85
+2025-09-17 00:17:22,445 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:22,529 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.473, 阈值0.85
+2025-09-17 00:17:22,586 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.496, 阈值0.85
+2025-09-17 00:17:22,636 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:22,687 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.517, 阈值0.85
+2025-09-17 00:17:22,740 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:22,790 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.516, 阈值0.85
+2025-09-17 00:17:22,841 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.535, 阈值0.85
+2025-09-17 00:17:22,901 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.561, 阈值0.85
+2025-09-17 00:17:23,182 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.582, 阈值0.85
+2025-09-17 00:17:23,229 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.489, 阈值0.85
+2025-09-17 00:17:23,275 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.456, 阈值0.85
+2025-09-17 00:17:23,321 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.450, 阈值0.85
+2025-09-17 00:17:23,365 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:23,409 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:23,461 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.451, 阈值0.85
+2025-09-17 00:17:23,520 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:23,567 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:23,612 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.453, 阈值0.85
+2025-09-17 00:17:23,655 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.457, 阈值0.85
+2025-09-17 00:17:23,706 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.460, 阈值0.85
+2025-09-17 00:17:23,750 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.448, 阈值0.85
+2025-09-17 00:17:23,793 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:23,850 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:23,911 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.463, 阈值0.85
+2025-09-17 00:17:23,966 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:24,018 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.473, 阈值0.85
+2025-09-17 00:17:24,071 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.496, 阈值0.85
+2025-09-17 00:17:24,134 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:24,186 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.517, 阈值0.85
+2025-09-17 00:17:24,237 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:24,289 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.516, 阈值0.85
+2025-09-17 00:17:24,342 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.535, 阈值0.85
+2025-09-17 00:17:24,394 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.561, 阈值0.85
+2025-09-17 00:17:24,677 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.582, 阈值0.85
+2025-09-17 00:17:24,721 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.489, 阈值0.85
+2025-09-17 00:17:24,765 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.456, 阈值0.85
+2025-09-17 00:17:24,809 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.450, 阈值0.85
+2025-09-17 00:17:24,854 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:24,902 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:24,948 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.451, 阈值0.85
+2025-09-17 00:17:24,993 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:25,036 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:25,079 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.453, 阈值0.85
+2025-09-17 00:17:25,121 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.457, 阈值0.85
+2025-09-17 00:17:25,164 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.460, 阈值0.85
+2025-09-17 00:17:25,207 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.448, 阈值0.85
+2025-09-17 00:17:25,250 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:25,307 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:25,357 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.463, 阈值0.85
+2025-09-17 00:17:25,412 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:25,482 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.473, 阈值0.85
+2025-09-17 00:17:25,558 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.496, 阈值0.85
+2025-09-17 00:17:25,616 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:25,676 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.517, 阈值0.85
+2025-09-17 00:17:25,732 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:25,786 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.516, 阈值0.85
+2025-09-17 00:17:25,839 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.535, 阈值0.85
+2025-09-17 00:17:25,894 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.561, 阈值0.85
+2025-09-17 00:17:26,181 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.582, 阈值0.85
+2025-09-17 00:17:26,226 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.489, 阈值0.85
+2025-09-17 00:17:26,270 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.456, 阈值0.85
+2025-09-17 00:17:26,314 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.450, 阈值0.85
+2025-09-17 00:17:26,368 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:26,410 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.449, 阈值0.85
+2025-09-17 00:17:26,453 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.451, 阈值0.85
+2025-09-17 00:17:26,498 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:26,547 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.452, 阈值0.85
+2025-09-17 00:17:26,587 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.453, 阈值0.85
+2025-09-17 00:17:26,626 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.457, 阈值0.85
+2025-09-17 00:17:26,667 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.460, 阈值0.85
+2025-09-17 00:17:26,706 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.448, 阈值0.85
+2025-09-17 00:17:26,749 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:26,799 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.462, 阈值0.85
+2025-09-17 00:17:26,862 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.463, 阈值0.85
+2025-09-17 00:17:26,915 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:26,965 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.473, 阈值0.85
+2025-09-17 00:17:27,013 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.496, 阈值0.85
+2025-09-17 00:17:27,059 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:27,104 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.517, 阈值0.85
+2025-09-17 00:17:27,153 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.509, 阈值0.85
+2025-09-17 00:17:27,196 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.516, 阈值0.85
+2025-09-17 00:17:27,241 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.535, 阈值0.85
+2025-09-17 00:17:27,286 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.561, 阈值0.85
+2025-09-17 00:17:27,582 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.456, 阈值0.85
+2025-09-17 00:17:27,626 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.455, 阈值0.85
+2025-09-17 00:17:27,666 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.457, 阈值0.85
+2025-09-17 00:17:27,705 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.459, 阈值0.85
+2025-09-17 00:17:27,747 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:27,786 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.463, 阈值0.85
+2025-09-17 00:17:27,832 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.464, 阈值0.85
+2025-09-17 00:17:27,876 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.465, 阈值0.85
+2025-09-17 00:17:27,917 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.464, 阈值0.85
+2025-09-17 00:17:27,959 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.461, 阈值0.85
+2025-09-17 00:17:27,998 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.489, 阈值0.85
+2025-09-17 00:17:28,040 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.505, 阈值0.85
+2025-09-17 00:17:28,081 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.503, 阈值0.85
+2025-09-17 00:17:28,122 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.510, 阈值0.85
+2025-09-17 00:17:28,170 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.528, 阈值0.85
+2025-09-17 00:17:28,224 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.558, 阈值0.85
+2025-09-17 00:17:28,306 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.595, 阈值0.85
+2025-09-17 00:17:28,362 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.656, 阈值0.85
+2025-09-17 00:17:28,413 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.730, 阈值0.85
+2025-09-17 00:17:28,495 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.806, 阈值0.85
+2025-09-17 00:17:28,561 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.888, 阈值0.85
+2025-09-17 00:17:28,614 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.949, 阈值0.85
+2025-09-17 00:17:28,663 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.986, 阈值0.85
+2025-09-17 00:17:28,712 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.964, 阈值0.85
+2025-09-17 00:17:28,760 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.907, 阈值0.85
+2025-09-17 00:17:28,967 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.580, 阈值0.85
+2025-09-17 00:17:29,003 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.579, 阈值0.85
+2025-09-17 00:17:29,039 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.562, 阈值0.85
+2025-09-17 00:17:29,076 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.541, 阈值0.85
+2025-09-17 00:17:29,113 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.529, 阈值0.85
+2025-09-17 00:17:29,151 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.527, 阈值0.85
+2025-09-17 00:17:29,190 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.517, 阈值0.85
+2025-09-17 00:17:29,230 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.536, 阈值0.85
+2025-09-17 00:17:29,271 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.542, 阈值0.85
+2025-09-17 00:17:29,315 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.549, 阈值0.85
+2025-09-17 00:17:29,354 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.553, 阈值0.85
+2025-09-17 00:17:29,392 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.555, 阈值0.85
+2025-09-17 00:17:29,436 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.507, 阈值0.85
+2025-09-17 00:17:29,485 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.543, 阈值0.85
+2025-09-17 00:17:29,540 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.534, 阈值0.85
+2025-09-17 00:17:29,579 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.534, 阈值0.85
+2025-09-17 00:17:29,619 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.575, 阈值0.85
+2025-09-17 00:17:29,659 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.609, 阈值0.85
+2025-09-17 00:17:29,703 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.681, 阈值0.85
+2025-09-17 00:17:29,743 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.715, 阈值0.85
+2025-09-17 00:17:29,782 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.783, 阈值0.85
+2025-09-17 00:17:29,821 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.876, 阈值0.85
+2025-09-17 00:17:29,862 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.953, 阈值0.85
+2025-09-17 00:17:29,903 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.936, 阈值0.85
+2025-09-17 00:17:29,941 - core.automation_tool.ImageMatcher - INFO - 模板匹配结果 - 最大匹配度：0.833, 阈值0.85
+2025-09-17 00:17:29,943 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.953
+2025-09-17 00:17:30,127 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-17 00:17:30,264 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:30,546 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:30,785 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:31,038 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:31,286 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:31,538 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:31,829 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:32,070 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:32,326 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:32,566 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:32,818 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:33,072 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:33,320 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:33,567 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:33,818 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:34,069 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:34,318 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:34,570 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:34,819 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:35,069 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:35,316 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:35,567 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:35,820 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:36,068 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:36,317 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:36,566 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:17:36,768 - core.behavior_tree.BehaviorTree - ERROR - 行为树执行异常: Error code from Windows: 1400 - 无效的窗口句柄。
+2025-09-17 00:17:36,768 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 24.66s
+2025-09-17 00:18:09,745 - core.app_controller - INFO - 应用程序已清理
+2025-09-17 00:18:10,243 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-17 00:18:10,243 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-17 00:18:10,243 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-17 00:18:10,244 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-17 00:18:10,244 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-17 00:18:10,246 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-17 00:18:10,246 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-17 00:18:10,246 - core.task_system - INFO - 注册任务: 登录
+2025-09-17 00:18:10,246 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-17 00:18:30,199 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-17 00:18:30,199 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-17 00:18:35,701 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-17 00:18:35,701 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-17 00:18:38,087 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.866
+2025-09-17 00:18:38,292 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-17 00:18:38,451 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:38,691 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:38,948 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:39,192 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:39,447 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:39,691 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:39,941 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:40,228 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:40,478 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:40,722 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:40,979 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:41,230 - core.automation_tool.ImageMatcher - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-17 00:18:41,342 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:41,444 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:41,545 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:41,646 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:41,748 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:41,848 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:41,950 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:42,051 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:42,155 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:42,257 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:42,361 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:42,464 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:42,565 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:42,666 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:42,768 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:42,869 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:42,970 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:43,071 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:43,173 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:43,274 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:43,377 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:43,479 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:43,581 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:43,682 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:43,783 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:43,885 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:43,987 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:44,088 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:44,189 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:44,292 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:44,411 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:44,512 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:44,615 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:44,716 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:44,816 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:44,918 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:45,019 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:45,121 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:45,222 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:45,325 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:45,428 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:45,532 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:45,632 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:45,734 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:45,838 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:45,941 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:46,042 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:46,143 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:46,245 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-17 00:18:46,345 - core.app_controller - INFO - 应用程序已清理
+2025-09-17 00:18:46,884 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-17 00:18:46,885 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-17 00:18:46,885 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-17 00:18:46,886 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-17 00:18:46,886 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-17 00:18:46,888 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-17 00:18:46,888 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-17 00:18:46,888 - core.task_system - INFO - 注册任务: 登录
+2025-09-17 00:18:46,889 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-17 00:19:04,559 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 09:50:02,666 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 09:50:02,681 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 09:50:02,681 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 09:50:02,682 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 09:50:02,682 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 09:50:02,686 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 09:50:02,687 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 09:50:02,687 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 09:50:02,687 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 09:50:05,041 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 09:50:48,594 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 09:50:48,595 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 09:50:48,595 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 09:50:48,596 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 09:50:48,596 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 09:50:48,718 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 09:50:48,718 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 09:50:48,718 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 09:50:48,718 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 09:56:27,051 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 09:56:27,053 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 09:56:30,002 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 09:56:30,002 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 09:56:31,436 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 09:56:31,436 - core.automation_tool.Win32SeizeController - INFO - 正在激活目标窗口...
+2025-09-19 09:56:31,595 - core.automation_tool.Win32SeizeController - INFO - 窗口激活成功
+2025-09-19 09:56:31,595 - core.automation_tool.Win32SeizeController - INFO - touch_down: contact=0, x=1103, y=718, screen=(1367, 842)
+2025-09-19 09:56:31,614 - core.automation_tool.Win32SeizeController - INFO - touch_up: contact=0
+2025-09-19 09:56:31,614 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 09:56:31,632 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:31,761 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:31,877 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:31,994 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:32,111 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:32,227 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:32,344 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:32,477 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:32,593 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:32,712 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:32,827 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:32,944 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:33,060 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:33,177 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:33,293 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:33,411 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:33,527 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:33,644 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:33,761 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:33,877 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:33,993 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:34,110 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:34,228 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:34,343 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:34,461 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:34,577 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:34,694 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:34,810 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:34,927 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:35,043 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:35,160 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:35,277 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:35,394 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:35,511 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:35,627 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:35,743 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:35,860 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:35,977 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:36,094 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:36,210 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:36,326 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:36,444 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:36,561 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:36,677 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:36,794 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:36,911 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:37,027 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:37,145 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:37,262 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:37,379 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:37,494 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:37,611 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:37,735 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:37,861 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:37,978 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:38,094 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:38,210 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:38,330 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:38,444 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:38,563 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:38,678 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:38,794 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:38,910 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:39,029 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:39,144 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:39,261 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:39,377 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:39,494 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:39,613 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:39,729 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:39,844 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:39,961 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:40,078 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:40,195 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:40,312 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:40,427 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:40,543 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:40,664 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:40,778 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:40,894 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:41,012 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:41,127 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:41,244 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:41,360 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:41,477 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:41,595 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:41,712 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:41,826 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:41,943 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:42,060 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:42,177 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:42,298 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:42,431 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:42,546 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:42,663 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:42,780 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:42,895 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:43,011 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:43,128 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:43,244 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:43,376 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:43,495 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:43,611 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:43,726 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:43,843 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:43,960 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:44,077 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:44,193 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:44,310 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:44,427 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:44,543 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:44,660 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:44,776 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:44,894 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:45,010 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:45,126 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:45,243 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:45,359 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:45,477 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:45,594 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:45,712 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:45,835 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:45,967 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:46,093 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:46,210 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:46,326 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:46,444 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:46,560 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:46,677 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:46,793 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:46,910 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:47,028 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:47,145 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:47,260 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:47,379 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:47,493 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:47,611 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:47,727 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:47,843 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:47,960 - core.automation_tool.ImageMatcherEngine - ERROR - 无法加载模板: templates/main_menu_indicator.png
+2025-09-19 09:56:47,972 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 09:57:52,280 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 09:57:52,281 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 09:57:52,281 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 09:57:52,282 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 09:57:52,282 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 09:57:52,384 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 09:57:52,384 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 09:57:52,384 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 09:57:52,384 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 09:58:00,354 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 09:58:00,356 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 09:58:03,657 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 09:58:03,657 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 09:58:04,962 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 09:58:04,962 - core.automation_tool.Win32SeizeController - INFO - 正在激活目标窗口...
+2025-09-19 09:58:05,115 - core.automation_tool.Win32SeizeController - INFO - 窗口激活成功
+2025-09-19 09:58:05,115 - core.automation_tool.Win32SeizeController - INFO - touch_down: contact=0, x=1103, y=718, screen=(1367, 842)
+2025-09-19 09:58:05,132 - core.automation_tool.Win32SeizeController - INFO - touch_up: contact=0
+2025-09-19 09:58:05,132 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 09:58:25,797 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 22.14s
+2025-09-19 09:58:25,797 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 22.14s
+2025-09-19 09:59:02,756 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 09:59:13,436 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 09:59:13,437 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 09:59:13,437 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 09:59:13,437 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 09:59:13,438 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 09:59:13,449 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 09:59:13,449 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 09:59:13,449 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 09:59:13,449 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 09:59:20,563 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 09:59:20,564 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 09:59:23,291 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 09:59:23,291 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 09:59:24,626 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 09:59:24,647 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 09:59:45,598 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 10:00:23,782 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 10:00:23,782 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 10:00:23,783 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 10:00:23,783 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 10:00:23,783 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 10:00:23,786 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 10:00:23,786 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 10:00:23,786 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 10:00:23,786 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 10:00:30,212 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 10:00:30,212 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 10:00:35,256 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 10:00:35,256 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 10:00:37,098 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.969
+2025-09-19 10:00:37,199 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 10:00:38,118 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 2.86s
+2025-09-19 10:00:38,118 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 2.86s
+2025-09-19 10:00:44,215 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 10:07:25,402 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 10:07:25,402 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 10:07:25,403 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 10:07:25,403 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 10:07:25,403 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 10:07:25,479 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 10:07:25,479 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 10:07:25,479 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 10:07:25,479 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 10:07:35,201 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 10:07:35,202 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 10:07:39,873 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 10:07:39,873 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 10:07:41,185 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 10:07:41,209 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 10:07:45,132 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:45,233 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:45,336 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:45,436 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:45,539 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:45,640 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:45,742 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:45,843 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:45,945 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:46,046 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:46,148 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:46,249 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:46,351 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:46,453 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:46,554 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:46,655 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:46,762 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:46,866 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:46,967 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:47,071 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:47,172 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 10:07:47,227 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 10:18:55,594 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 10:18:55,594 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 10:18:55,594 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 10:18:55,595 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 10:18:55,595 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 10:21:00,824 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 10:21:00,824 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 10:21:00,825 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 10:21:00,825 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 10:21:00,825 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 10:22:50,528 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 10:22:50,529 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 10:22:50,529 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 10:22:50,530 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 10:22:50,530 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 10:22:50,533 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: 游戏窗口
+2025-09-19 10:22:50,568 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 10:22:50,568 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 10:22:50,569 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 10:22:50,569 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 10:23:01,410 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 10:23:01,411 - core.automation_tool.GameAutomationTool - INFO - 通过精确标题找到窗口句柄: 526934 ('GM13夺宝棋兵-PC  ')
+2025-09-19 10:23:01,412 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 10:23:05,593 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 10:23:05,594 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 10:23:06,905 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 10:23:06,905 - core.automation_tool.Win32InputController - INFO - 激活目标窗口...
+2025-09-19 10:23:06,905 - core.automation_tool.Win32InputController - WARNING - 窗口激活失败，继续尝试发送消息: module 'win32api' has no attribute 'AttachThreadInput'
+2025-09-19 10:23:06,905 - core.automation_tool.Win32InputController - INFO - Win32消息点击: (1103, 718), hwnd=526934
+2025-09-19 10:23:06,941 - core.automation_tool.Win32InputController - ERROR - Win32点击失败: module 'win32con' has no attribute 'WM_LBUTTONCLICK'
+2025-09-19 10:23:06,941 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 1.35s
+2025-09-19 10:23:06,942 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 1.35s
+2025-09-19 10:23:14,293 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 10:45:43,199 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 10:45:43,200 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 10:45:43,200 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 10:45:43,201 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 10:45:43,201 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 10:45:43,205 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: 游戏窗口
+2025-09-19 10:45:43,212 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 10:45:43,212 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 10:45:43,212 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 10:45:43,212 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 10:45:53,155 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 10:45:53,156 - core.automation_tool.GameAutomationTool - INFO - 通过精确标题找到窗口句柄: 526934 ('GM13夺宝棋兵-PC  ')
+2025-09-19 10:45:53,157 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 10:45:55,939 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 10:45:55,939 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 10:45:57,253 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 10:45:57,253 - core.automation_tool.Win32InputController - INFO - 激活目标窗口...
+2025-09-19 10:45:57,404 - core.automation_tool.Win32InputController - INFO - Win32消息点击: (1103, 718), hwnd=526934
+2025-09-19 10:45:57,445 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 10:46:04,709 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 10:48:00,011 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 10:48:00,012 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 10:48:00,012 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 10:48:00,012 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 10:48:00,012 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 10:48:00,016 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: 游戏窗口
+2025-09-19 10:48:00,025 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 10:48:00,025 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 10:48:00,025 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 10:48:00,026 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 10:48:05,755 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 10:48:05,756 - core.automation_tool.GameAutomationTool - INFO - 通过精确标题找到窗口句柄: 526934 ('GM13夺宝棋兵-PC  ')
+2025-09-19 10:48:05,756 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 10:48:07,946 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 10:48:07,947 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 10:48:09,292 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 10:48:09,292 - core.automation_tool.Win32InputController - INFO - 激活目标窗口...
+2025-09-19 10:48:09,439 - core.automation_tool.Win32InputController - INFO - Win32消息点击: (1103, 718), hwnd=526934
+2025-09-19 10:48:09,488 - core.automation_tool.Win32InputController - INFO - Win32点击成功
+2025-09-19 10:48:09,489 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 10:48:30,438 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 11:10:50,813 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 11:10:50,814 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 11:10:50,814 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 11:10:50,815 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 11:10:50,815 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 11:10:50,825 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 11:10:50,826 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 11:10:50,826 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 11:10:50,826 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 11:10:59,066 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 11:10:59,066 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 11:11:02,274 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 11:11:02,275 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 11:11:05,046 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 11:11:05,069 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 11:11:10,343 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:10,444 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:10,545 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:10,647 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:10,748 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:10,849 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:10,951 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:11,052 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:11,153 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:11,254 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:11,356 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:11,457 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:11,559 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:11,661 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:11,762 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:11,864 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:11,965 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:12,067 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:12,168 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:12,272 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:12,373 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:12,475 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:12,577 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:12,678 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:12,779 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-19 11:11:12,804 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 11:11:51,229 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 11:11:51,229 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 11:11:51,229 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 11:11:51,230 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 11:11:51,230 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 11:17:10,540 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 11:17:10,541 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 11:17:10,541 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 11:17:10,542 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 11:17:10,542 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 11:17:10,555 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 11:17:10,556 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 11:17:10,556 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 11:17:10,556 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 11:17:25,129 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 11:17:25,130 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 11:17:27,441 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 11:17:27,441 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 11:17:28,807 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 11:17:28,807 - core.automation_tool.Win32SeizeController - INFO - 正在激活目标窗口...
+2025-09-19 11:17:28,961 - core.automation_tool.Win32SeizeController - INFO - 窗口激活成功
+2025-09-19 11:17:28,961 - core.automation_tool.Win32SeizeController - INFO - touch_down: contact=0, x=1050, y=726, screen=(1050, 726)
+2025-09-19 11:17:28,984 - core.automation_tool.Win32SeizeController - INFO - touch_up: contact=0
+2025-09-19 11:17:28,984 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 11:17:30,614 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 3.17s
+2025-09-19 11:17:30,614 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 3.17s
+2025-09-19 11:17:35,771 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 11:18:09,542 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 11:18:09,543 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 11:18:09,543 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 11:18:09,543 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 11:18:09,543 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 11:18:09,554 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 11:18:09,554 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 11:18:09,554 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 11:18:09,554 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 11:18:40,743 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 11:18:40,745 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 11:18:42,359 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 11:18:42,359 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 11:18:43,674 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 11:18:43,694 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 11:18:50,507 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 11:31:04,100 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 11:31:04,100 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 11:31:04,101 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 11:31:04,101 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 11:31:04,101 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 11:31:04,113 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 11:31:04,113 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 11:31:04,113 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 11:31:04,114 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 11:31:08,596 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 11:31:08,598 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 11:31:12,180 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 11:31:12,180 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 11:31:13,535 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 11:31:13,572 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 11:31:20,092 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 11:31:21,853 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 11:31:21,854 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 11:31:21,855 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 11:31:21,855 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 11:31:21,855 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 11:31:21,867 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 11:31:21,867 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 11:31:21,868 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 11:31:21,882 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 11:31:26,893 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 11:31:26,893 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 11:31:30,852 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 11:31:30,853 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 11:31:32,207 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 11:31:32,231 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 11:31:39,366 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 11:32:56,773 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 11:32:56,773 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 11:32:56,774 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 11:32:56,774 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 11:32:56,774 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 11:32:56,785 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 11:32:56,785 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 11:32:56,785 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 11:32:56,785 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 11:33:01,347 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 11:33:01,348 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 11:33:03,530 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 11:33:03,530 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 11:33:04,881 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 11:33:04,904 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 11:33:30,133 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 11:33:32,049 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 11:33:32,049 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 11:33:32,050 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 11:33:32,050 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 11:33:32,050 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 11:33:32,065 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 11:33:32,065 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 11:33:32,065 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 11:33:32,065 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 11:33:36,754 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 11:33:36,756 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 11:33:40,106 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 11:33:40,107 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 11:33:41,488 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 11:33:41,514 - core.behavior_tree.ClickTemplateNode - INFO - 点击: templates/Login/login_button.png
+2025-09-19 11:33:45,060 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 15:37:08,738 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 15:37:08,753 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 15:37:08,753 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 15:37:08,753 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 15:37:08,754 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 15:37:08,843 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 15:37:08,843 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 15:37:08,843 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 15:37:08,843 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 15:37:14,679 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 15:37:14,681 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 15:37:17,118 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 15:37:17,118 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 15:37:19,259 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 15:37:26,130 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 15:37:32,985 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 15:37:36,722 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 15:37:59,092 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 15:37:59,093 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 15:37:59,093 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 15:37:59,094 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 15:37:59,094 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 15:37:59,132 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 15:37:59,134 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 15:37:59,134 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 15:37:59,134 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 15:38:05,439 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 15:38:05,440 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 15:38:08,311 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 15:38:08,311 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 15:38:10,331 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-19 15:38:10,331 - core.automation_tool.Win32SeizeController - INFO - 正在激活目标窗口...
+2025-09-19 15:38:10,483 - core.automation_tool.Win32SeizeController - INFO - 窗口激活成功
+2025-09-19 15:38:10,483 - core.automation_tool.Win32SeizeController - INFO - touch_down: contact=0, x=1148, y=702, screen=(1148, 702)
+2025-09-19 15:38:10,509 - core.automation_tool.Win32SeizeController - INFO - touch_up: contact=0
+2025-09-19 15:38:11,562 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 3.25s
+2025-09-19 15:38:11,563 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 3.25s
+2025-09-19 15:38:16,535 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 23:35:52,388 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 23:35:52,389 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 23:35:52,389 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 23:35:52,389 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 23:35:52,389 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 23:35:52,409 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 23:35:52,410 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 23:35:52,410 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 23:35:52,410 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 23:35:58,651 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 23:35:58,654 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 23:36:02,711 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 23:36:02,711 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 23:36:15,802 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.977
+2025-09-19 23:36:15,802 - core.automation_tool.Win32SeizeController - INFO - touch_down: contact=0, x=1459, y=943, screen=(1459, 943)
+2025-09-19 23:36:15,840 - core.automation_tool.Win32SeizeController - INFO - touch_up: contact=0
+2025-09-19 23:36:23,408 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.977
+2025-09-19 23:36:23,408 - core.automation_tool.Win32SeizeController - INFO - touch_down: contact=0, x=1459, y=943, screen=(1459, 943)
+2025-09-19 23:36:23,433 - core.automation_tool.Win32SeizeController - INFO - touch_up: contact=0
+2025-09-19 23:36:30,991 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.977
+2025-09-19 23:36:30,992 - core.automation_tool.Win32SeizeController - INFO - touch_down: contact=0, x=1459, y=943, screen=(1459, 943)
+2025-09-19 23:36:31,028 - core.automation_tool.Win32SeizeController - INFO - touch_up: contact=0
+2025-09-19 23:36:32,366 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 29.66s
+2025-09-19 23:36:32,367 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 29.66s
+2025-09-19 23:37:33,641 - core.app_controller - INFO - 应用程序已清理
+2025-09-19 23:38:17,665 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-19 23:38:17,665 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-19 23:38:17,666 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-19 23:38:17,666 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-19 23:38:17,666 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-19 23:38:17,669 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-19 23:38:17,669 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-19 23:38:17,669 - core.task_system - INFO - 注册任务: 登录
+2025-09-19 23:38:17,669 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-19 23:38:33,483 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-19 23:38:33,497 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-19 23:38:36,107 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-19 23:38:36,108 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-19 23:38:45,603 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.977
+2025-09-19 23:38:47,008 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 10.90s
+2025-09-19 23:38:47,009 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 10.90s
+2025-09-19 23:39:01,638 - core.app_controller - INFO - 应用程序已清理
+2025-09-20 09:51:22,924 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-20 09:51:22,925 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-20 09:51:22,925 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-20 09:51:22,925 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-20 09:51:22,926 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-20 09:51:22,932 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-20 09:51:22,932 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-20 09:51:22,932 - core.task_system - INFO - 注册任务: 登录
+2025-09-20 09:51:22,932 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-20 09:52:29,101 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-20 09:52:29,101 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-20 09:52:31,284 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-20 09:52:31,284 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-20 09:52:35,722 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-20 09:52:36,823 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 5.54s
+2025-09-20 09:52:36,823 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 5.54s
+2025-09-20 09:52:42,588 - core.app_controller - INFO - 应用程序已清理
+2025-09-20 11:17:50,682 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-20 11:17:50,684 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-20 11:17:50,684 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-20 11:17:50,685 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-20 11:17:50,685 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-20 11:17:50,687 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-20 11:17:50,690 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-20 11:17:50,690 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-20 11:17:50,690 - core.task_system - INFO - 注册任务: 登录
+2025-09-20 11:17:50,691 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-20 11:17:55,605 - core.automation_tool.GameAutomationTool - INFO - 识别调试已开启
+2025-09-20 11:17:55,605 - core.app_controller - INFO - 识别调试已开启
+2025-09-20 11:18:11,845 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-20 11:18:11,845 - core.automation_tool.GameAutomationTool - INFO - 识别调试已开启
+2025-09-20 11:18:11,845 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-20 11:18:18,469 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-20 11:18:18,469 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-20 11:18:21,404 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.988
+2025-09-20 11:18:21,461 - core.automation_tool.GameAutomationTool - INFO - 调试截图已保存: annotated_login_button_20250920_111821_0_988.png, crop_login_button_20250920_111821_0_988.png
+2025-09-20 11:18:23,087 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 4.62s
+2025-09-20 11:18:23,087 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 4.62s
+2025-09-20 11:19:06,782 - core.app_controller - INFO - 应用程序已清理
+2025-09-20 11:21:33,565 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-20 11:21:33,565 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-20 11:21:33,566 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-20 11:21:33,566 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-20 11:21:33,566 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-20 11:21:33,568 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-20 11:21:33,570 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-20 11:21:33,570 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-20 11:21:33,570 - core.task_system - INFO - 注册任务: 登录
+2025-09-20 11:21:33,570 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-20 11:21:58,096 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-20 11:21:58,096 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-20 11:21:58,096 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-20 11:22:00,575 - core.automation_tool.GameAutomationTool - INFO - 识别调试已开启
+2025-09-20 11:22:00,575 - core.app_controller - INFO - 识别调试已开启
+2025-09-20 11:22:03,639 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-20 11:22:03,639 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-20 11:22:06,574 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.975
+2025-09-20 11:22:06,613 - core.automation_tool.GameAutomationTool - INFO - 调试截图已保存: annotated_login_button_20250920_112206_0_975.png
+2025-09-20 11:22:08,229 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 4.59s
+2025-09-20 11:22:08,230 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 4.59s
+2025-09-20 11:22:23,340 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 12:33:44,127 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 12:33:44,141 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 12:33:44,141 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 12:33:44,142 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 12:33:44,143 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 12:33:44,143 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 12:33:44,146 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 12:33:44,149 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 12:33:44,150 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 12:33:44,150 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 12:33:44,150 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 12:34:34,431 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 12:34:34,445 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 12:34:34,445 - core.app_controller - INFO - 窗口标题已更新: 游戏窗口
+2025-09-21 12:34:38,155 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 12:34:38,155 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 12:34:38,155 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 12:34:38,156 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 12:34:38,156 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 12:34:38,156 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 12:34:38,156 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 12:34:38,157 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 12:34:38,157 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 12:34:38,157 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 12:34:38,157 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 12:34:38,158 - core.app_controller - INFO - 配置重新加载完成
+2025-09-21 12:34:45,207 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 12:39:26,395 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 12:39:26,395 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 12:39:26,396 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 12:39:26,396 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 12:39:26,396 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 12:39:26,397 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 12:39:26,398 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 12:39:26,401 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 12:39:26,401 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 12:39:26,402 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 12:39:26,402 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 12:39:43,986 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'synthetic_touch'}
+2025-09-21 12:40:44,015 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 12:40:44,015 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 12:40:44,016 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 12:40:47,246 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 12:40:47,247 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 12:40:50,311 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 12:40:57,793 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 12:41:00,670 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:00,771 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:00,872 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:00,974 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:01,077 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:01,179 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:01,280 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:01,382 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:01,483 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:01,584 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:01,686 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:01,787 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:01,888 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:01,989 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:02,091 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:02,192 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:02,293 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:02,394 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:02,495 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:02,597 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:02,698 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:02,802 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:02,906 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:03,009 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:03,110 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:03,211 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:03,313 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:03,415 - core.automation_tool.GameAutomationTool - WARNING - 未找到窗口: gm
+2025-09-21 12:41:03,703 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 12:41:05,577 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 12:41:05,578 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 12:41:05,578 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 12:41:05,579 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 12:41:05,579 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 12:41:05,579 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 12:41:05,581 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 12:41:05,582 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 12:41:05,582 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 12:41:05,582 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 12:41:05,584 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 12:41:14,446 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'synthetic_mouse'}
+2025-09-21 12:41:27,936 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 12:41:27,938 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 12:41:27,939 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 12:42:01,383 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 12:42:01,384 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 12:42:04,531 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 12:42:04,789 - core.automation_tool.TouchInjectionInputController - ERROR - CreateSyntheticPointerDevice 失败
+2025-09-21 12:42:06,256 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 12:42:06,517 - core.automation_tool.TouchInjectionInputController - ERROR - CreateSyntheticPointerDevice 失败
+2025-09-21 12:42:08,032 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 12:42:08,291 - core.automation_tool.TouchInjectionInputController - ERROR - CreateSyntheticPointerDevice 失败
+2025-09-21 12:42:08,292 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 6.91s
+2025-09-21 12:42:08,292 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 6.91s
+2025-09-21 12:45:04,809 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 12:45:10,410 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 12:45:10,410 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 12:45:12,318 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 12:45:12,580 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 2.17s
+2025-09-21 12:45:12,580 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 2.17s
+2025-09-21 13:20:18,785 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:20:18,785 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 13:20:18,786 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 13:20:18,786 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 13:20:18,786 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 13:20:18,787 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:20:18,788 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:20:18,790 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 13:20:18,790 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 13:20:18,790 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 13:20:18,791 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 13:20:51,024 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 13:20:58,168 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 13:20:58,168 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:20:58,168 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 13:21:05,315 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:21:05,315 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:21:08,217 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:21:08,496 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, GetLastError=87
+2025-09-21 13:21:10,000 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:21:10,262 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, GetLastError=87
+2025-09-21 13:21:11,736 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:21:11,992 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, GetLastError=87
+2025-09-21 13:21:11,992 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 6.68s
+2025-09-21 13:21:11,992 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 6.68s
+2025-09-21 13:21:45,025 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 13:26:02,041 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:26:02,042 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 13:26:02,042 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 13:26:02,043 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 13:26:02,043 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 13:26:02,043 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:26:02,044 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:26:02,046 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 13:26:02,046 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 13:26:02,046 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 13:26:02,047 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 13:26:11,971 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 13:26:11,971 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:26:11,972 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 13:26:20,599 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 13:26:23,249 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:26:23,250 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:26:26,247 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:26:26,515 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, GetLastError=87
+2025-09-21 13:26:28,017 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:26:28,274 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, GetLastError=87
+2025-09-21 13:26:29,829 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:26:30,091 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, GetLastError=87
+2025-09-21 13:26:30,091 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 6.84s
+2025-09-21 13:26:30,091 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 6.84s
+2025-09-21 13:26:36,182 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 13:41:37,720 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:41:37,720 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 13:41:37,721 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 13:41:37,721 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 13:41:37,721 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 13:41:37,721 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:41:37,723 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:41:37,724 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 13:41:37,724 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 13:41:37,725 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 13:41:37,725 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 13:41:46,380 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 13:41:46,380 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:41:46,380 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 13:41:53,975 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 13:41:57,519 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:41:57,519 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:42:00,531 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:42:00,791 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 13:42:00,791 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 13:42:00,791 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 13:42:02,278 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:42:02,538 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 13:42:02,538 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 13:42:02,538 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 13:42:04,032 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:42:04,292 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 13:42:04,293 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 13:42:04,293 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 13:42:04,294 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 6.77s
+2025-09-21 13:42:04,294 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 6.77s
+2025-09-21 13:46:59,576 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 13:47:00,196 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:47:00,197 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 13:47:00,197 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 13:47:00,198 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 13:47:00,198 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 13:47:00,198 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:47:00,200 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:47:00,202 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 13:47:00,202 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 13:47:00,202 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 13:47:00,202 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 13:47:08,475 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 13:47:08,475 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:47:08,475 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 13:47:28,113 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'synthetic_touch'}
+2025-09-21 13:47:32,222 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:47:32,222 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:47:35,176 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:47:42,677 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:47:50,270 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:47:53,105 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: timeout, 耗时: 20.88s
+2025-09-21 13:47:53,105 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: timeout, 耗时: 20.88s
+2025-09-21 13:48:00,896 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 13:48:04,646 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:48:04,647 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 13:48:04,648 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 13:48:04,648 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 13:48:04,648 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 13:48:04,649 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:48:04,650 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:48:04,653 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 13:48:04,653 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 13:48:04,653 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 13:48:04,653 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 13:48:16,063 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 13:48:16,063 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:48:16,063 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 13:48:34,908 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 13:48:36,975 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:48:36,975 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:48:39,953 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:48:40,206 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 13:48:40,206 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 13:48:40,206 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 13:48:41,709 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:48:41,963 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 13:48:41,963 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 13:48:41,963 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 13:48:43,492 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:48:43,751 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 13:48:43,751 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 13:48:43,751 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 13:48:43,752 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 6.78s
+2025-09-21 13:48:43,752 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 6.78s
+2025-09-21 13:48:52,653 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 13:48:55,174 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:48:55,174 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 13:48:55,175 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 13:48:55,176 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 13:48:55,176 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 13:48:55,176 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:48:55,178 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:48:55,179 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 13:48:55,180 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 13:48:55,180 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 13:48:55,180 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 13:49:18,336 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 13:49:18,336 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:49:18,336 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 13:49:24,608 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 13:49:26,388 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:49:26,388 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:49:29,472 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:49:29,728 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 13:49:29,728 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 13:49:29,729 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 13:49:31,190 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:49:31,462 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 13:49:31,462 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 13:49:31,462 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 13:49:32,940 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:49:33,197 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 13:49:33,197 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 13:49:33,197 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 13:49:33,198 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 6.81s
+2025-09-21 13:49:33,198 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 6.81s
+2025-09-21 13:49:37,899 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:49:37,899 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:49:39,799 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:49:40,055 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 13:49:40,055 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 13:49:40,055 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 13:49:40,056 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 2.16s
+2025-09-21 13:49:40,056 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 2.16s
+2025-09-21 13:49:46,976 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 13:52:47,137 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:52:47,138 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 13:52:47,138 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 13:52:47,138 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 13:52:47,138 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 13:52:47,139 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:52:47,140 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:52:47,142 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 13:52:47,142 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 13:52:47,142 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 13:52:47,142 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 13:53:06,189 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 13:53:06,189 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:53:06,189 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 13:53:10,631 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: win32_message, 选项: {}
+2025-09-21 13:53:12,682 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:53:12,682 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:53:15,644 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:53:23,409 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:53:31,193 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:53:32,942 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: timeout, 耗时: 20.26s
+2025-09-21 13:53:32,942 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: timeout, 耗时: 20.26s
+2025-09-21 13:53:45,285 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: pyautogui, 选项: {}
+2025-09-21 13:53:49,011 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:53:49,011 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:53:50,969 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 1.96s
+2025-09-21 13:53:50,970 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 1.96s
+2025-09-21 13:54:07,908 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:54:07,909 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:54:09,869 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 1.96s
+2025-09-21 13:54:09,869 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 1.96s
+2025-09-21 13:54:17,263 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: win32_seize, 选项: {}
+2025-09-21 13:54:22,033 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:54:22,033 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:54:24,014 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 1.98s
+2025-09-21 13:54:24,014 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 1.98s
+2025-09-21 13:54:30,970 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 13:54:33,374 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:54:33,375 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 13:54:33,376 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 13:54:33,377 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 13:54:33,377 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 13:54:33,377 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 13:54:33,379 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:54:33,381 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 13:54:33,381 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 13:54:33,381 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 13:54:33,382 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 13:54:45,835 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 13:54:45,835 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 13:54:45,835 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 13:55:05,025 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: pyautogui, 选项: {}
+2025-09-21 13:55:07,070 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:55:07,071 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:55:10,018 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:55:11,745 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 4.67s
+2025-09-21 13:55:11,746 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 4.68s
+2025-09-21 13:55:49,358 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:55:49,358 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:55:52,714 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:55:54,655 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 5.30s
+2025-09-21 13:55:54,655 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 5.30s
+2025-09-21 13:56:24,715 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: win32_seize, 选项: {}
+2025-09-21 13:56:27,874 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:56:27,874 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:56:31,445 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 13:56:31,702 - core.automation_tool.Win32SeizeController - INFO - touch_down: contact=0, x=857, y=796, screen=(857, 796)
+2025-09-21 13:56:31,730 - core.automation_tool.Win32SeizeController - INFO - touch_up: contact=0
+2025-09-21 13:56:33,036 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 5.16s
+2025-09-21 13:56:33,037 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 5.16s
+2025-09-21 13:57:05,594 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 13:57:09,966 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:57:09,966 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:57:11,961 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 1.99s
+2025-09-21 13:57:11,961 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 2.00s
+2025-09-21 13:57:33,653 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: win32_seize, 选项: {}
+2025-09-21 13:57:35,732 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:57:35,732 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:57:37,643 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 1.91s
+2025-09-21 13:57:37,643 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 1.91s
+2025-09-21 13:58:00,094 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:58:00,094 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:58:00,352 - core.automation_tool.Win32SeizeController - INFO - 正在激活目标窗口...
+2025-09-21 13:58:00,352 - core.automation_tool.Win32SeizeController - ERROR - 窗口激活失败: (1400, 'SetForegroundWindow', '无效的窗口句柄。')
+2025-09-21 13:58:01,286 - core.automation_tool.Win32SeizeController - INFO - 正在激活目标窗口...
+2025-09-21 13:58:01,287 - core.automation_tool.Win32SeizeController - ERROR - 窗口激活失败: (1400, 'SetForegroundWindow', '无效的窗口句柄。')
+2025-09-21 13:58:02,003 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 1.91s
+2025-09-21 13:58:02,004 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 1.91s
+2025-09-21 13:58:19,917 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 13:58:19,918 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 13:58:20,174 - core.automation_tool.Win32SeizeController - INFO - 正在激活目标窗口...
+2025-09-21 13:58:20,174 - core.automation_tool.Win32SeizeController - ERROR - 窗口激活失败: (1400, 'SetForegroundWindow', '无效的窗口句柄。')
+2025-09-21 13:58:21,083 - core.automation_tool.Win32SeizeController - INFO - 正在激活目标窗口...
+2025-09-21 13:58:21,083 - core.automation_tool.Win32SeizeController - ERROR - 窗口激活失败: (1400, 'SetForegroundWindow', '无效的窗口句柄。')
+2025-09-21 13:58:21,829 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 1.91s
+2025-09-21 13:58:21,830 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 1.91s
+2025-09-21 14:22:05,953 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 14:22:06,573 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 14:22:06,574 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 14:22:06,574 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 14:22:06,575 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 14:22:06,575 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 14:22:06,575 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 14:22:06,577 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 14:22:06,578 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 14:22:06,578 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 14:22:06,579 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 14:22:06,579 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 14:22:18,053 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 14:22:18,054 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 14:22:18,054 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 14:22:23,991 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 14:22:32,543 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 14:22:32,544 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 14:22:35,637 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:22:35,894 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:22:35,894 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:22:35,894 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:22:37,422 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:22:37,679 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:22:37,680 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:22:37,680 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:22:39,155 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:22:39,411 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:22:39,411 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:22:39,411 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:22:39,412 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 6.87s
+2025-09-21 14:22:39,412 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 6.87s
+2025-09-21 14:22:45,719 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: pyautogui, 选项: {}
+2025-09-21 14:22:49,315 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 14:22:49,315 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 14:22:51,146 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:22:52,916 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 3.60s
+2025-09-21 14:22:52,916 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 3.60s
+2025-09-21 14:22:59,445 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 14:28:14,561 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 14:28:14,562 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 14:28:14,562 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 14:28:14,562 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 14:28:14,562 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 14:28:14,563 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 14:28:14,564 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 14:28:14,566 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 14:28:14,566 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 14:28:14,566 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 14:28:14,567 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 14:28:37,661 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 14:28:37,661 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 14:28:37,662 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 14:28:50,520 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 14:28:52,278 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 14:28:52,278 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 14:28:55,274 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:28:55,610 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:28:55,610 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:28:55,610 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:28:57,114 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:28:57,368 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:28:57,368 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:28:57,368 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:28:58,851 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:28:59,107 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:28:59,107 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:28:59,107 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:28:59,107 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 6.83s
+2025-09-21 14:28:59,107 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 6.83s
+2025-09-21 14:29:06,165 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 14:34:58,498 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 14:34:58,498 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 14:34:58,499 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 14:34:58,499 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 14:34:58,499 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 14:34:58,500 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 14:34:58,501 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 14:34:58,503 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 14:34:58,503 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 14:34:58,504 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 14:34:58,504 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 14:35:19,572 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 14:35:19,572 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 14:35:19,573 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 14:35:32,009 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 14:35:34,017 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 14:35:34,017 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 14:35:37,010 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:35:37,272 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:35:37,272 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:35:37,273 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:35:37,273 - core.automation_tool.TouchInjectionInputController - WARNING - Legacy touch 注入失败，尝试使用合成鼠标注入
+2025-09-21 14:35:37,273 - core.automation_tool.TouchInjectionInputController - ERROR - CreateSyntheticPointerDevice 失败 (feedback=DEFAULT), GetLastError=87
+2025-09-21 14:35:37,273 - core.automation_tool.TouchInjectionInputController - ERROR - CreateSyntheticPointerDevice 失败 (feedback=NONE), GetLastError=87
+2025-09-21 14:35:38,788 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:35:39,038 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:35:39,038 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:35:39,038 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:35:39,038 - core.automation_tool.TouchInjectionInputController - WARNING - Legacy touch 注入失败，尝试使用合成鼠标注入
+2025-09-21 14:35:39,039 - core.automation_tool.TouchInjectionInputController - ERROR - CreateSyntheticPointerDevice 失败 (feedback=DEFAULT), GetLastError=87
+2025-09-21 14:35:39,039 - core.automation_tool.TouchInjectionInputController - ERROR - CreateSyntheticPointerDevice 失败 (feedback=NONE), GetLastError=87
+2025-09-21 14:35:40,543 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:35:40,801 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:35:40,801 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:35:40,801 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:35:40,801 - core.automation_tool.TouchInjectionInputController - WARNING - Legacy touch 注入失败，尝试使用合成鼠标注入
+2025-09-21 14:35:40,802 - core.automation_tool.TouchInjectionInputController - ERROR - CreateSyntheticPointerDevice 失败 (feedback=DEFAULT), GetLastError=87
+2025-09-21 14:35:40,802 - core.automation_tool.TouchInjectionInputController - ERROR - CreateSyntheticPointerDevice 失败 (feedback=NONE), GetLastError=87
+2025-09-21 14:35:40,802 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 6.78s
+2025-09-21 14:35:40,802 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 6.78s
+2025-09-21 14:49:01,441 - core.app_controller - INFO - 应用程序已清理
+2025-09-21 14:54:14,857 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 14:54:14,858 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 14:54:14,859 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 14:54:14,859 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 14:54:14,859 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 14:54:14,860 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 14:54:14,861 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 14:54:14,862 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 14:54:14,863 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 14:54:14,863 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 14:54:14,863 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 14:54:46,050 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 14:54:46,050 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 14:54:46,051 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 14:54:50,440 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 14:54:50,440 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 14:54:53,538 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:55:01,096 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:55:04,186 - core.automation_tool.WindowManager - WARNING - 激活窗口失败: Error code from Windows: 0 - 操作成功完成。
+2025-09-21 14:55:08,569 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:55:10,168 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: success, 耗时: 19.72s
+2025-09-21 14:55:10,168 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: success, 耗时: 19.73s
+2025-09-21 14:55:23,384 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 14:55:59,724 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 14:55:59,724 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 14:56:01,683 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 1.96s
+2025-09-21 14:56:01,683 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 1.96s
+2025-09-21 14:56:14,751 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 14:56:14,754 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 14:56:14,754 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 14:56:14,754 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 14:56:14,754 - core.config_manager - INFO - 成功加载配置: 1 个任务
+2025-09-21 14:56:14,755 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 14:56:14,756 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 14:56:14,757 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 14:56:14,757 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 14:56:14,758 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 14:56:14,758 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 14:56:29,522 - core.config_manager - INFO - 成功保存配置: config\automation_config.json
+2025-09-21 14:56:29,523 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 14:56:29,523 - core.app_controller - INFO - 窗口标题已更新: gm
+2025-09-21 14:56:40,697 - core.automation_tool.GameAutomationTool - INFO - 输入方法已切换到: touch_injection, 选项: {'touch_mode': 'legacy_touch'}
+2025-09-21 14:56:46,001 - core.task_system.BehaviorTreeTask - INFO - 开始执行任务: 登录
+2025-09-21 14:56:46,001 - core.task_system.BehaviorTreeTask - INFO - 开始执行行为树任务: 登录
+2025-09-21 14:56:48,991 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:56:49,252 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:56:49,253 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:56:49,254 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:56:50,749 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:56:51,006 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:56:51,007 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:56:51,008 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:56:52,515 - core.automation_tool.GameAutomationTool - INFO - 找到目标 templates/Login/login_button.png, 匹配度: 0.999
+2025-09-21 14:56:52,781 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x1, pressure=False, orient=False, GetLastError=87
+2025-09-21 14:56:52,781 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x5, pressure=True, orient=False, GetLastError=87
+2025-09-21 14:56:52,783 - core.automation_tool.TouchInjectionInputController - ERROR - InjectTouchInput(DOWN) 失败, mask=0x7, pressure=True, orient=True, GetLastError=87
+2025-09-21 14:56:52,783 - core.behavior_tree.BehaviorTree - INFO - 行为树 登录行为树 执行完成: failed, 耗时: 6.78s
+2025-09-21 14:56:52,784 - core.task_system.BehaviorTreeTask - INFO - 任务完成: 登录, 状态: failed, 耗时: 6.78s
+2025-09-21 15:17:30,870 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 15:17:30,871 - core.config_manager - INFO - 加载任务: 竞技场收菜 (来源: arena_daily_reward.json)
+2025-09-21 15:17:30,871 - core.config_manager - WARNING - 跳过无效配置文件 automation_config.json: 缺少任务名称
+2025-09-21 15:17:30,872 - core.config_manager - INFO - 加载任务: 基地挂机奖励 (来源: base_defense_reward.json)
+2025-09-21 15:17:30,872 - core.config_manager - INFO - 加载任务: 每日普通商店 (来源: daily_normal_shop.json)
+2025-09-21 15:17:30,873 - core.config_manager - WARNING - 跳过无效配置文件 default_config.json: 缺少任务名称
+2025-09-21 15:17:30,873 - core.config_manager - INFO - 加载任务: 派遣任务 (来源: dispatch.json)
+2025-09-21 15:17:30,873 - core.config_manager - INFO - 加载任务: 登录 (来源: login.json)
+2025-09-21 15:17:30,873 - core.config_manager - INFO - 加载任务: 模拟室战斗 (来源: simulation_room.json)
+2025-09-21 15:17:30,873 - core.config_manager - INFO - 加载任务: 社交点数 (来源: social_points.json)
+2025-09-21 15:17:30,873 - core.config_manager - INFO - 成功加载配置: 7 个任务
+2025-09-21 15:17:30,875 - core.config_manager - INFO - 加载全局设置: config\global_settings.json
+2025-09-21 15:17:30,876 - core.automation_tool.GameAutomationTool - INFO - 识别调试已关闭
+2025-09-21 15:17:30,879 - core.task_factory - INFO - 加载任务插件: example_tasks.py
+2025-09-21 15:17:30,879 - core.app_controller - INFO - 成功创建任务: 竞技场收菜 (类型: behavior_tree)
+2025-09-21 15:17:30,879 - core.task_system - INFO - 注册任务: 竞技场收菜
+2025-09-21 15:17:30,879 - core.app_controller - INFO - 成功创建任务: 基地挂机奖励 (类型: behavior_tree)
+2025-09-21 15:17:30,879 - core.task_system - INFO - 注册任务: 基地挂机奖励
+2025-09-21 15:17:30,880 - core.app_controller - INFO - 成功创建任务: 每日普通商店 (类型: behavior_tree)
+2025-09-21 15:17:30,880 - core.task_system - INFO - 注册任务: 每日普通商店
+2025-09-21 15:17:30,880 - core.app_controller - INFO - 成功创建任务: 派遣任务 (类型: behavior_tree)
+2025-09-21 15:17:30,880 - core.task_system - INFO - 注册任务: 派遣任务
+2025-09-21 15:17:30,880 - core.app_controller - INFO - 成功创建任务: 登录 (类型: behavior_tree)
+2025-09-21 15:17:30,880 - core.task_system - INFO - 注册任务: 登录
+2025-09-21 15:17:30,880 - core.app_controller - INFO - 成功创建任务: 模拟室战斗 (类型: behavior_tree)
+2025-09-21 15:17:30,880 - core.task_system - INFO - 注册任务: 模拟室战斗
+2025-09-21 15:17:30,880 - core.app_controller - INFO - 成功创建任务: 社交点数 (类型: behavior_tree)
+2025-09-21 15:17:30,881 - core.task_system - INFO - 注册任务: 社交点数
+2025-09-21 15:17:30,881 - core.app_controller - INFO - 应用程序初始化完成
+2025-09-21 15:17:43,471 - core.app_controller - INFO - 应用程序已清理

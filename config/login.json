@@ -1,0 +1,39 @@
+{
+    "name": "登录",
+    "type": "behavior_tree",
+    "description": "处理游戏登录流程，等待加载页面并点击登录按钮",
+    "enabled": true,
+    "timeout": 180.0,
+    "parameters": {
+        "behavior_tree": {
+            "name": "登录行为树",
+            "root": {
+                "type": "sequence",
+                "name": "登录流程",
+                "children": [
+                    {
+                        "type": "wait_template",
+                        "name": "等待登录页面加载",
+                        "template_path": "Login/login_page_indicator.png",
+                        "timeout": 120.0,
+                        "description": "等待游戏加载完成并显示登录页面"
+                    },
+                    {
+                        "type": "click_template",
+                        "name": "点击登录按钮",
+                        "template_path": "Login/login_button.png",
+                        "max_attempts": 3,
+                        "description": "点击登录按钮进入游戏"
+                    },
+                    {
+                        "type": "wait_template",
+                        "name": "等待进入主页面",
+                        "template_path": "main_menu_indicator.png",
+                        "timeout": 60.0,
+                        "description": "等待登录成功并进入主页面"
+                    }
+                ]
+            }
+        }
+    }
+}

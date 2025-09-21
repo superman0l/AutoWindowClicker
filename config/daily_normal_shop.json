@@ -1,0 +1,328 @@
+{
+  "name": "每日普通商店",
+  "type": "behavior_tree", 
+  "description": "每日普通商店任务，支持动态识别和循环收集",
+  "enabled": true,
+  "timeout": 300.0,
+  "parameters": {
+    "behavior_tree": {
+      "name": "每日普通商店行为树",
+      "root": {
+        "type": "sequence",
+        "name": "普通商店主流程",
+        "children": [
+          {
+            "type": "wait_template",
+            "name": "确认在主页面",
+            "template_path": "main_menu_indicator.png"
+          },
+          {
+            "type": "click_template",
+            "name": "点击商店按钮",
+            "template_path": "NormalShop/normalshop_button.png"
+          },
+          {
+            "type": "click_template",
+            "name": "点击商店按钮",
+            "template_path": "NormalShop/normalshop_button.png"
+          },
+          {
+            "type": "click_template",
+            "name": "点击商店按钮",
+            "template_path": "NormalShop/normalshop_button.png"
+          },
+          {
+            "type": "click_template",
+            "name": "点击商店按钮",
+            "template_path": "NormalShop/normalshop_button.png"
+          },
+          {
+            "type": "wait_template",
+            "name": "等待商店页面",
+            "template_path": "NormalShop/normalshop_page_indicator.png"
+          },
+          {
+            "type": "sequence",
+            "name": "子任务1-基础奖励",
+            "children": [
+              {
+                "type": "click_template",
+                "name": "点击免费物品",
+                "template_path": "NormalShop/normalshop_free_item.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "等待购买页面",
+                "template_path": "NormalShop/normalshop_free_item_indicator.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击免费购买",
+                "template_path": "NormalShop/buy.png"
+              },
+              {
+                "type": "action",
+                "name": "关闭奖励页面",
+                "action": "close_popup",
+                "params": {
+                    "popup_templates": [
+                        "reward_indicator.png"
+                    ],
+                    "close_buttons": [
+                        "reward_button.png"
+                    ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "selector",
+            "name": "子任务2-条件性奖励(金币买红球)",
+            "children": [
+              {
+                "type": "sequence",
+                "name": "存在条件奖励时",
+                "children": [
+                  {
+                    "type": "condition",
+                    "name": "识别条件按钮是否存在",
+                    "condition": "template_exists",
+                    "params": {
+                      "template_path": "NormalShop/normalshop_gold_for_redball.png"
+                    }
+                  },
+                  {
+                    "type": "click_template",
+                    "name": "点击条件按钮",
+                    "template_path": "NormalShop/normalshop_gold_for_redball.png"
+                  },
+                  {
+                    "type": "wait_template",
+                    "name": "等待购买页面",
+                    "template_path": "NormalShop/normalshop_gold_for_redball_indicator.png"
+                  },
+                  {
+                    "type": "click_template",
+                    "name": "点击购买",
+                    "template_path": "NormalShop/buy.png"
+                  },
+                  {
+                    "type": "action",
+                    "name": "关闭条件奖励页面",
+                    "action": "close_popup",
+                    "params": {
+                        "popup_templates": [
+                            "reward_indicator.png"
+                        ],
+                        "close_buttons": [
+                            "reward_button.png"
+                        ]
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "name": "无条件奖励时跳过",
+                "action": "log_message",
+                "params": {
+                  "message": "无金币可购买的红球"
+                }
+              }
+            ]
+          },
+          {
+            "type": "selector",
+            "name": "子任务3-竞技场商店",
+            "children": [
+              {
+                "type": "sequence",
+                "name": "循环收集流程",
+                "children": [
+                  {
+                    "type": "click_template",
+                    "name": "进入竞技场商店页面",
+                    "template_path": "NormalShop/normalshop_arenashop.png"
+                  },
+                  {
+                    "type": "wait_template",
+                    "name": "等待竞技场商店页面",
+                    "template_path": "NormalShop/normalshop_arenashop_indicator.png"
+                  },
+                  {
+                    "type": "while",
+                    "name": "循环购买可用技能书",
+                    "_disabled": true,
+                    "_comment": "当有可购买的目标技能书时循环购买(未实装)",
+                    "condition": "multiple_templates",
+                    "condition_params": {
+                      "templates": [
+                        "NormalShop/arena_skill_book_1.png",
+                        "NormalShop/arena_skill_book_2.png",
+                        "NormalShop/arena_skill_book_3.png"
+                      ],
+                      "threshold": 0.85
+                    },
+                    "child": {
+                      "type": "selector",
+                      "name": "尝试购买任一可用技能书",
+                      "children": [
+                        {
+                          "type": "sequence",
+                          "name": "购买技能书1",
+                          "children": [
+                            {
+                              "type": "condition",
+                              "name": "检查技能书1是否可购买",
+                              "condition": "template_exists",
+                              "params": {
+                                "template_path": "NormalShop/arena_skill_book_1.png"
+                              }
+                            },
+                            {
+                              "type": "click_template",
+                              "name": "点击购买技能书1",
+                              "template_path": "NormalShop/arena_skill_book_1.png"
+                            },
+                            {
+                              "type": "wait_template",
+                              "name": "等待购买确认页面",
+                              "template_path": "NormalShop/buy_confirm_page.png"
+                            },
+                            {
+                              "type": "click_template",
+                              "name": "确认购买",
+                              "template_path": "NormalShop/buy.png"
+                            },
+                            {
+                              "type": "action",
+                              "name": "关闭购买奖励页面",
+                              "action": "close_popup",
+                              "params": {
+                                "popup_templates": [
+                                  "reward_indicator.png"
+                                ],
+                                "close_buttons": [
+                                  "reward_button.png"
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "sequence",
+                          "name": "购买技能书2",
+                          "children": [
+                            {
+                              "type": "condition",
+                              "name": "检查技能书2是否可购买",
+                              "condition": "template_exists",
+                              "params": {
+                                "template_path": "NormalShop/arena_skill_book_2.png"
+                              }
+                            },
+                            {
+                              "type": "click_template",
+                              "name": "点击购买技能书2",
+                              "template_path": "NormalShop/arena_skill_book_2.png"
+                            },
+                            {
+                              "type": "wait_template",
+                              "name": "等待购买确认页面",
+                              "template_path": "NormalShop/buy_confirm_page.png"
+                            },
+                            {
+                              "type": "click_template",
+                              "name": "确认购买",
+                              "template_path": "NormalShop/buy.png"
+                            },
+                            {
+                              "type": "action",
+                              "name": "关闭购买奖励页面",
+                              "action": "close_popup",
+                              "params": {
+                                "popup_templates": [
+                                  "reward_indicator.png"
+                                ],
+                                "close_buttons": [
+                                  "reward_button.png"
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "sequence",
+                          "name": "购买技能书3",
+                          "children": [
+                            {
+                              "type": "condition",
+                              "name": "检查技能书3是否可购买",
+                              "condition": "template_exists",
+                              "params": {
+                                "template_path": "NormalShop/arena_skill_book_3.png"
+                              }
+                            },
+                            {
+                              "type": "click_template",
+                              "name": "点击购买技能书3",
+                              "template_path": "NormalShop/arena_skill_book_3.png"
+                            },
+                            {
+                              "type": "wait_template",
+                              "name": "等待购买确认页面",
+                              "template_path": "NormalShop/buy_confirm_page.png"
+                            },
+                            {
+                              "type": "click_template",
+                              "name": "确认购买",
+                              "template_path": "NormalShop/buy.png"
+                            },
+                            {
+                              "type": "action",
+                              "name": "关闭购买奖励页面",
+                              "action": "close_popup",
+                              "params": {
+                                "popup_templates": [
+                                  "reward_indicator.png"
+                                ],
+                                "close_buttons": [
+                                  "reward_button.png"
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "action",
+                          "name": "无可购买技能书",
+                          "action": "log_message",
+                          "params": {
+                            "message": "当前无可购买的目标技能书"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "name": "跳过高级奖励",
+                "action": "log_message",
+                "params": {
+                  "message": "跳过高级奖励收集"
+                }
+              }
+            ]
+          },
+          {
+            "type": "click_template",
+            "name": "返回主页面",
+            "template_path": "back_to_main_button.png"
+          }
+        ]
+      }
+    }
+  }
+}

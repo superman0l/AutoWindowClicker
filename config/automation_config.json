@@ -1,0 +1,978 @@
+{
+  "window": {
+    "title": "ni",
+    "check_interval": 1.0
+  },
+  "tasks": [
+    {
+      "name": "竞技场收菜",
+      "enabled": true,
+      "timeout": 180.0,
+      "parameters": {
+        "behavior_tree": {
+          "name": "竞技场收菜行为树",
+          "root": {
+            "type": "sequence",
+            "name": "竞技场收菜流程",
+            "children": [
+              {
+                "type": "wait_template",
+                "name": "确认在主页面",
+                "template_path": "main_menu_indicator.png"
+              },
+              {
+                "type": "click_then_wait",
+                "name": "点击方舟并等待方舟页面",
+                "click_template": "ark.png",
+                "wait_templates": "ark_indicator.png",
+                "after_click_delay": 0.25,
+                "retry_delay": 0.5,
+                "description": "点击登录按钮并等待进入主页面"
+              },
+              {
+                "type": "selector",
+                "name": "竞技场奖励处理",
+                "children": [
+                  {
+                    "type": "sequence",
+                    "name": "有奖励时的处理流程",
+                    "children": [
+                      {
+                        "type": "condition",
+                        "name": "检查是否有奖励按钮",
+                        "condition": "template_exists",
+                        "params": {
+                          "template_path": "Arena/arena_reward_button.png"
+                        }
+                      },
+                      {
+                        "type": "click_template",
+                        "name": "点击奖励按钮",
+                        "template_path": "Arena/arena_reward_button.png"
+                      },
+                      {
+                        "type": "wait_template",
+                        "name": "等待奖励页面",
+                        "template_path": "Arena/arena_reward_page.png"
+                      },
+                      {
+                        "type": "click_template",
+                        "name": "领取奖励",
+                        "template_path": "Arena/arena_collect_reward_button.png"
+                      },
+                      {
+                        "type": "action",
+                        "name": "关闭奖励页面",
+                        "action": "close_popup",
+                        "params": {
+                          "popup_templates": [
+                            "reward_indicator.png"
+                          ],
+                          "close_buttons": [
+                            "reward_button.png"
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "action",
+                    "name": "无奖励时的处理",
+                    "action": "log_message",
+                    "params": {
+                      "message": "竞技场无可收取奖励"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "click_template",
+                "name": "返回主页面",
+                "template_path": "back_to_main_button.png"
+              }
+            ]
+          }
+        },
+        "type": "behavior_tree",
+        "description": "竞技场奖励收集，包含条件判断"
+      }
+    },
+    {
+      "name": "基地挂机奖励",
+      "enabled": true,
+      "timeout": 300.0,
+      "parameters": {
+        "behavior_tree": {
+          "name": "基地挂机奖励行为树",
+          "root": {
+            "type": "sequence",
+            "name": "基地挂机奖励主流程",
+            "children": [
+              {
+                "type": "wait_template",
+                "name": "确认在主页面",
+                "template_path": "main_menu_indicator.png"
+              },
+              {
+                "type": "selector",
+                "name": "寻找基地挂机按钮",
+                "children": [
+                  {
+                    "type": "click_template",
+                    "name": "点击样式1按钮",
+                    "template_path": "BaseDefense/base_reward_button_style1.png"
+                  },
+                  {
+                    "type": "click_template",
+                    "name": "点击样式2按钮",
+                    "template_path": "BaseDefense/base_reward_button_style2.png"
+                  }
+                ]
+              },
+              {
+                "type": "wait_template",
+                "name": "等待基地页面",
+                "template_path": "BaseDefense/base_page_indicator.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击进入子页面",
+                "template_path": "BaseDefense/base_clear_button.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "等待子页面",
+                "template_path": "BaseDefense/base_clear_indicator.png"
+              },
+              {
+                "type": "sequence",
+                "name": "子任务1-循环识别和收集",
+                "children": [
+                  {
+                    "type": "while",
+                    "name": "当有可歼灭次数时循环处理",
+                    "condition": "template_exists",
+                    "condition_params": {
+                      "template_path": "BaseDefense/base_clear_available.png",
+                      "threshold": 0.85
+                    },
+                    "child": {
+                      "type": "sequence",
+                      "name": "单次歼灭流程",
+                      "children": [
+                        {
+                          "type": "click_template",
+                          "name": "点击按钮领取奖励：进行歼灭",
+                          "template_path": "BaseDefense/base_clear_exec.png"
+                        },
+                        {
+                          "type": "action",
+                          "name": "关闭奖励页面",
+                          "action": "close_popup",
+                          "params": {
+                            "popup_templates": [
+                              "reward_indicator.png"
+                            ],
+                            "close_buttons": [
+                              "reward_button.png"
+                            ]
+                          }
+                        },
+                        {
+                          "type": "action",
+                          "name": "等待处理完成",
+                          "action": "log_message",
+                          "params": {
+                            "message": "完成一次歼灭，检查是否还有剩余次数"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "click_template",
+                "name": "返回上一页面",
+                "template_path": "BaseDefense/base_clear_back.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "确保回到基地页面",
+                "template_path": "BaseDefense/base_page_indicator.png"
+              },
+              {
+                "type": "sequence",
+                "name": "子任务2-收集其他奖励",
+                "children": [
+                  {
+                    "type": "click_template",
+                    "name": "点击领取按钮",
+                    "template_path": "BaseDefense/base_collect_button.png"
+                  },
+                  {
+                    "type": "selector",
+                    "name": "处理可能的额外奖励层",
+                    "children": [
+                      {
+                        "type": "sequence",
+                        "name": "有升级时先关闭额外层",
+                        "children": [
+                          {
+                            "type": "condition",
+                            "name": "检查是否有升级奖励层",
+                            "condition": "template_exists",
+                            "params": {
+                              "template_path": "reward_levelup_indicator.png"
+                            }
+                          },
+                          {
+                            "type": "action",
+                            "name": "关闭升级奖励层",
+                            "action": "close_popup",
+                            "params": {
+                              "popup_templates": [
+                                "reward_levelup_indicator.png"
+                              ],
+                              "close_buttons": [
+                                "extra_reward_ok_button.png",
+                                "extra_reward_close_button.png"
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "type": "action",
+                        "name": "无额外奖励层",
+                        "action": "log_message",
+                        "params": {
+                          "message": "无升级，直接处理基础奖励页面"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "action",
+                    "name": "关闭奖励页面",
+                    "action": "close_popup",
+                    "params": {
+                      "popup_templates": [
+                        "reward_indicator.png"
+                      ],
+                      "close_buttons": [
+                        "reward_button.png"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "click_template",
+                "name": "返回主页面",
+                "template_path": "BaseDefense/base_clear_back.png"
+              }
+            ]
+          }
+        },
+        "type": "behavior_tree",
+        "description": "基地挂机奖励收集任务"
+      }
+    },
+    {
+      "name": "每日普通商店",
+      "enabled": true,
+      "timeout": 300.0,
+      "parameters": {
+        "behavior_tree": {
+          "name": "每日普通商店行为树",
+          "root": {
+            "type": "sequence",
+            "name": "普通商店主流程",
+            "children": [
+              {
+                "type": "wait_template",
+                "name": "确认在主页面",
+                "template_path": "main_menu_indicator.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击商店按钮",
+                "template_path": "NormalShop/normalshop_button.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击商店按钮",
+                "template_path": "NormalShop/normalshop_button.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击商店按钮",
+                "template_path": "NormalShop/normalshop_button.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击商店按钮",
+                "template_path": "NormalShop/normalshop_button.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "等待商店页面",
+                "template_path": "NormalShop/normalshop_page_indicator.png"
+              },
+              {
+                "type": "sequence",
+                "name": "子任务1-基础奖励",
+                "children": [
+                  {
+                    "type": "click_template",
+                    "name": "点击免费物品",
+                    "template_path": "NormalShop/normalshop_free_item.png"
+                  },
+                  {
+                    "type": "wait_template",
+                    "name": "等待购买页面",
+                    "template_path": "NormalShop/normalshop_free_item_indicator.png"
+                  },
+                  {
+                    "type": "click_template",
+                    "name": "点击免费购买",
+                    "template_path": "NormalShop/buy.png"
+                  },
+                  {
+                    "type": "action",
+                    "name": "关闭奖励页面",
+                    "action": "close_popup",
+                    "params": {
+                      "popup_templates": [
+                        "reward_indicator.png"
+                      ],
+                      "close_buttons": [
+                        "reward_button.png"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "selector",
+                "name": "子任务2-条件性奖励(金币买红球)",
+                "children": [
+                  {
+                    "type": "sequence",
+                    "name": "存在条件奖励时",
+                    "children": [
+                      {
+                        "type": "condition",
+                        "name": "识别条件按钮是否存在",
+                        "condition": "template_exists",
+                        "params": {
+                          "template_path": "NormalShop/normalshop_gold_for_redball.png"
+                        }
+                      },
+                      {
+                        "type": "click_template",
+                        "name": "点击条件按钮",
+                        "template_path": "NormalShop/normalshop_gold_for_redball.png"
+                      },
+                      {
+                        "type": "wait_template",
+                        "name": "等待购买页面",
+                        "template_path": "NormalShop/normalshop_gold_for_redball_indicator.png"
+                      },
+                      {
+                        "type": "click_template",
+                        "name": "点击购买",
+                        "template_path": "NormalShop/buy.png"
+                      },
+                      {
+                        "type": "action",
+                        "name": "关闭条件奖励页面",
+                        "action": "close_popup",
+                        "params": {
+                          "popup_templates": [
+                            "reward_indicator.png"
+                          ],
+                          "close_buttons": [
+                            "reward_button.png"
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "action",
+                    "name": "无条件奖励时跳过",
+                    "action": "log_message",
+                    "params": {
+                      "message": "无金币可购买的红球"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "selector",
+                "name": "子任务3-竞技场商店",
+                "children": [
+                  {
+                    "type": "sequence",
+                    "name": "循环收集流程",
+                    "children": [
+                      {
+                        "type": "click_template",
+                        "name": "进入竞技场商店页面",
+                        "template_path": "NormalShop/normalshop_arenashop.png"
+                      },
+                      {
+                        "type": "wait_template",
+                        "name": "等待竞技场商店页面",
+                        "template_path": "NormalShop/normalshop_arenashop_indicator.png"
+                      },
+                      {
+                        "type": "while",
+                        "name": "循环购买可用技能书",
+                        "_disabled": true,
+                        "_comment": "当有可购买的目标技能书时循环购买(未实装)",
+                        "condition": "multiple_templates",
+                        "condition_params": {
+                          "templates": [
+                            "NormalShop/arena_skill_book_1.png",
+                            "NormalShop/arena_skill_book_2.png",
+                            "NormalShop/arena_skill_book_3.png"
+                          ],
+                          "threshold": 0.85
+                        },
+                        "child": {
+                          "type": "selector",
+                          "name": "尝试购买任一可用技能书",
+                          "children": [
+                            {
+                              "type": "sequence",
+                              "name": "购买技能书1",
+                              "children": [
+                                {
+                                  "type": "condition",
+                                  "name": "检查技能书1是否可购买",
+                                  "condition": "template_exists",
+                                  "params": {
+                                    "template_path": "NormalShop/arena_skill_book_1.png"
+                                  }
+                                },
+                                {
+                                  "type": "click_template",
+                                  "name": "点击购买技能书1",
+                                  "template_path": "NormalShop/arena_skill_book_1.png"
+                                },
+                                {
+                                  "type": "wait_template",
+                                  "name": "等待购买确认页面",
+                                  "template_path": "NormalShop/buy_confirm_page.png"
+                                },
+                                {
+                                  "type": "click_template",
+                                  "name": "确认购买",
+                                  "template_path": "NormalShop/buy.png"
+                                },
+                                {
+                                  "type": "action",
+                                  "name": "关闭购买奖励页面",
+                                  "action": "close_popup",
+                                  "params": {
+                                    "popup_templates": [
+                                      "reward_indicator.png"
+                                    ],
+                                    "close_buttons": [
+                                      "reward_button.png"
+                                    ]
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "sequence",
+                              "name": "购买技能书2",
+                              "children": [
+                                {
+                                  "type": "condition",
+                                  "name": "检查技能书2是否可购买",
+                                  "condition": "template_exists",
+                                  "params": {
+                                    "template_path": "NormalShop/arena_skill_book_2.png"
+                                  }
+                                },
+                                {
+                                  "type": "click_template",
+                                  "name": "点击购买技能书2",
+                                  "template_path": "NormalShop/arena_skill_book_2.png"
+                                },
+                                {
+                                  "type": "wait_template",
+                                  "name": "等待购买确认页面",
+                                  "template_path": "NormalShop/buy_confirm_page.png"
+                                },
+                                {
+                                  "type": "click_template",
+                                  "name": "确认购买",
+                                  "template_path": "NormalShop/buy.png"
+                                },
+                                {
+                                  "type": "action",
+                                  "name": "关闭购买奖励页面",
+                                  "action": "close_popup",
+                                  "params": {
+                                    "popup_templates": [
+                                      "reward_indicator.png"
+                                    ],
+                                    "close_buttons": [
+                                      "reward_button.png"
+                                    ]
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "sequence",
+                              "name": "购买技能书3",
+                              "children": [
+                                {
+                                  "type": "condition",
+                                  "name": "检查技能书3是否可购买",
+                                  "condition": "template_exists",
+                                  "params": {
+                                    "template_path": "NormalShop/arena_skill_book_3.png"
+                                  }
+                                },
+                                {
+                                  "type": "click_template",
+                                  "name": "点击购买技能书3",
+                                  "template_path": "NormalShop/arena_skill_book_3.png"
+                                },
+                                {
+                                  "type": "wait_template",
+                                  "name": "等待购买确认页面",
+                                  "template_path": "NormalShop/buy_confirm_page.png"
+                                },
+                                {
+                                  "type": "click_template",
+                                  "name": "确认购买",
+                                  "template_path": "NormalShop/buy.png"
+                                },
+                                {
+                                  "type": "action",
+                                  "name": "关闭购买奖励页面",
+                                  "action": "close_popup",
+                                  "params": {
+                                    "popup_templates": [
+                                      "reward_indicator.png"
+                                    ],
+                                    "close_buttons": [
+                                      "reward_button.png"
+                                    ]
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "action",
+                              "name": "无可购买技能书",
+                              "action": "log_message",
+                              "params": {
+                                "message": "当前无可购买的目标技能书"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "action",
+                    "name": "跳过高级奖励",
+                    "action": "log_message",
+                    "params": {
+                      "message": "跳过高级奖励收集"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "click_template",
+                "name": "返回主页面",
+                "template_path": "back_to_main_button.png"
+              }
+            ]
+          }
+        },
+        "type": "behavior_tree",
+        "description": "每日普通商店任务，支持动态识别和循环收集"
+      }
+    },
+    {
+      "name": "派遣任务",
+      "enabled": true,
+      "timeout": 300.0,
+      "parameters": {
+        "behavior_tree": {
+          "name": "派遣任务行为树",
+          "root": {
+            "type": "sequence",
+            "name": "派遣任务主流程",
+            "children": [
+              {
+                "type": "wait_template",
+                "name": "确认在主页面",
+                "template_path": "main_menu_indicator.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击前哨基地",
+                "template_path": "outpost_base.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "等待前哨基地页面",
+                "template_path": "outpost_base_indicator.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击派遣按钮",
+                "template_path": "Dispatch/dispatch_button.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "等待派遣页面",
+                "template_path": "Dispatch/dispatch_page_indicator.png"
+              },
+              {
+                "type": "selector",
+                "name": "派遣状态处理",
+                "children": [
+                  {
+                    "type": "sequence",
+                    "name": "有完成的派遣",
+                    "children": [
+                      {
+                        "type": "condition",
+                        "name": "识别完成的派遣",
+                        "condition": "template_exists",
+                        "params": {
+                          "template_path": "Dispatch/dispatch_collect_button.png"
+                        }
+                      },
+                      {
+                        "type": "click_template",
+                        "name": "收取派遣奖励",
+                        "template_path": "Dispatch/dispatch_collect_button.png"
+                      },
+                      {
+                        "type": "action",
+                        "name": "关闭奖励页面",
+                        "action": "close_popup",
+                        "params": {
+                          "popup_templates": [
+                            "reward_indicator.png"
+                          ],
+                          "close_buttons": [
+                            "reward_button.png"
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "sequence",
+                    "name": "需要新派遣",
+                    "children": [
+                      {
+                        "type": "condition",
+                        "name": "识别可派遣",
+                        "condition": "template_exists",
+                        "params": {
+                          "template_path": "Dispatch/dispatch_available_button.png"
+                        }
+                      },
+                      {
+                        "type": "click_template",
+                        "name": "点击派遣位置",
+                        "template_path": "Dispatch/dispatch_available_button.png"
+                      },
+                      {
+                        "type": "wait_template",
+                        "name": "等待派遣选择页面",
+                        "template_path": "Dispatch/dispatch_all_page.png"
+                      },
+                      {
+                        "type": "click_template",
+                        "name": "确认派遣",
+                        "template_path": "Dispatch/dispatch_confirm_button.png"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "selector",
+                "name": "检查和退出",
+                "children": [
+                  {
+                    "type": "sequence",
+                    "name": "检查",
+                    "children": [
+                      {
+                        "type": "condition",
+                        "name": "检查没有可执行操作",
+                        "condition": "template_exists",
+                        "params": {
+                          "template_path": "Despatch/dispatch_none.png"
+                        }
+                      },
+                      {
+                        "type": "click_template",
+                        "name": "关闭派遣页",
+                        "template_path": "Despatch/dispatch_back.png"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "click_template",
+                "name": "返回主页面",
+                "template_path": "back_to_main_button.png"
+              }
+            ]
+          }
+        },
+        "type": "behavior_tree",
+        "description": "派遣任务，包含复杂的条件判断和分支逻辑"
+      }
+    },
+    {
+      "name": "登录",
+      "enabled": true,
+      "timeout": 180.0,
+      "parameters": {
+        "behavior_tree": {
+          "name": "登录行为树",
+          "root": {
+            "type": "sequence",
+            "name": "登录流程",
+            "children": [
+              {
+                "type": "wait_template",
+                "name": "等待登录页面加载",
+                "template_path": "Login/login_page_indicator.png",
+                "timeout": 120.0,
+                "description": "等待游戏加载完成并显示登录页面"
+              },
+              {
+                "type": "click_template",
+                "name": "点击登录按钮",
+                "template_path": "Login/login_button.png",
+                "max_attempts": 3,
+                "description": "点击登录按钮进入游戏"
+              },
+              {
+                "type": "wait_template",
+                "name": "等待进入主页面",
+                "template_path": "main_menu_indicator.png",
+                "timeout": 60.0,
+                "description": "等待登录成功并进入主页面"
+              }
+            ]
+          }
+        },
+        "type": "behavior_tree",
+        "description": "处理游戏登录流程，等待加载页面并点击登录按钮"
+      }
+    },
+    {
+      "name": "模拟室战斗",
+      "enabled": true,
+      "timeout": 600.0,
+      "parameters": {
+        "behavior_tree": {
+          "name": "模拟室战斗行为树",
+          "root": {
+            "type": "sequence",
+            "name": "模拟室战斗流程",
+            "children": [
+              {
+                "type": "wait_template",
+                "name": "确认在主页面",
+                "template_path": "main_menu_indicator.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击方舟",
+                "template_path": "ark.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "等待方舟页面",
+                "template_path": "ark_indicator.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击模拟室按钮",
+                "template_path": "Simulator/simulator_button.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "等待模拟室页面",
+                "template_path": "Simulator/simulator_page_indicator.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击开始模拟",
+                "template_path": "Simulator/simulator_start.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "等待模拟页面",
+                "template_path": "Simulator/simulator_selection_page.png"
+              },
+              {
+                "type": "click_template",
+                "name": "选择快速模拟",
+                "template_path": "Simulator/quick_simulate.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "等待增益效果页面",
+                "template_path": "Simulator/simulator_benefit_page.png"
+              },
+              {
+                "type": "click_template",
+                "name": "跳过增益效果选择",
+                "template_path": "Simulator/skip_benefit.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "进入战斗准备页面",
+                "template_path": "Simulator/battle_prepare_indicator.png"
+              },
+              {
+                "type": "click_template",
+                "name": "进入战斗",
+                "template_path": "Simulator/enter_battle.png"
+              },
+              {
+                "type": "timeout",
+                "name": "战斗超时控制",
+                "timeout": 300.0,
+                "child": {
+                  "type": "selector",
+                  "name": "等待战斗结束",
+                  "children": [
+                    {
+                      "type": "wait_template",
+                      "name": "等待结算界面",
+                      "template_path": "battle_end.png"
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "click_template",
+                "name": "点击返回按钮",
+                "template_path": "back_to_main_button.png"
+              },
+              {
+                "type": "wait_template",
+                "name": "确认返回主页面",
+                "template_path": "main_menu_indicator.png"
+              }
+            ]
+          }
+        },
+        "type": "behavior_tree",
+        "description": "模拟室战斗任务，包含等待战斗结束"
+      }
+    },
+    {
+      "name": "社交点数",
+      "enabled": true,
+      "timeout": 120.0,
+      "parameters": {
+        "behavior_tree": {
+          "name": "社交点数行为树",
+          "root": {
+            "type": "sequence",
+            "name": "社交点数收集流程",
+            "children": [
+              {
+                "type": "wait_template",
+                "name": "确认在主页面",
+                "template_path": "main_menu_indicator.png",
+                "timeout": 10.0,
+                "description": "确认当前在主页面"
+              },
+              {
+                "type": "click_template",
+                "name": "点击社交按钮",
+                "template_path": "Social/social_button.png",
+                "max_attempts": 3,
+                "description": "点击主页面的社交按钮"
+              },
+              {
+                "type": "wait_template",
+                "name": "等待社交页面加载",
+                "template_path": "Social/social_page_indicator.png",
+                "timeout": 15.0,
+                "description": "等待进入社交页面"
+              },
+              {
+                "type": "click_template",
+                "name": "点击收取点数按钮",
+                "template_path": "Social/collect_social_points_button.png",
+                "max_attempts": 3,
+                "description": "点击收取社交点数按钮"
+              },
+              {
+                "type": "action",
+                "name": "关闭弹窗",
+                "action": "close_popup",
+                "params": {
+                  "popup_templates": [
+                    "Social/info_indicator.png"
+                  ],
+                  "close_buttons": [
+                    "Social/info_confirm.png"
+                  ]
+                }
+              },
+              {
+                "type": "wait_template",
+                "name": "等待操作完成",
+                "template_path": "Social/social_page_indicator.png",
+                "timeout": 5.0,
+                "description": "等待返回社交页面"
+              },
+              {
+                "type": "click_template",
+                "name": "关闭社交页面",
+                "template_path": "back_to_main_button.png",
+                "max_attempts": 2,
+                "description": "点击返回按钮关闭社交页面"
+              },
+              {
+                "type": "wait_template",
+                "name": "确认返回主页面",
+                "template_path": "main_menu_indicator.png",
+                "timeout": 10.0,
+                "description": "确认已返回主页面"
+              }
+            ]
+          }
+        },
+        "type": "behavior_tree",
+        "description": "收集社交点数奖励，从主页面到社交页面进行点数收集"
+      }
+    }
+  ],
+  "template_dir": "templates",
+  "log_level": "INFO",
+  "execution_interval": 300.0,
+  "max_retries": 3
+}

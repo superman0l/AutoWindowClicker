@@ -1,0 +1,93 @@
+{
+    "name": "竞技场收菜",
+    "type": "behavior_tree",
+    "description": "竞技场奖励收集，包含条件判断",
+    "enabled": true,
+    "timeout": 180.0,
+    "parameters": {
+    "behavior_tree": {
+        "name": "竞技场收菜行为树",
+        "root": {
+        "type": "sequence",
+        "name": "竞技场收菜流程",
+        "children": [
+            {
+            "type": "wait_template",
+            "name": "确认在主页面",
+            "template_path": "main_menu_indicator.png"
+            },
+            {
+            "type": "click_then_wait",
+            "name": "点击方舟并等待方舟页面",
+            "click_template": "ark.png",
+            "wait_templates": "ark_indicator.png",
+            "after_click_delay": 0.25,
+            "retry_delay": 0.5,
+            "description": "点击登录按钮并等待进入主页面"
+            },
+            {
+            "type": "selector",
+            "name": "竞技场奖励处理",
+            "children": [
+                {
+                "type": "sequence",
+                "name": "有奖励时的处理流程",
+                "children": [
+                    {
+                    "type": "condition",
+                    "name": "检查是否有奖励按钮",
+                    "condition": "template_exists",
+                    "params": {
+                        "template_path": "Arena/arena_reward_button.png"
+                    }
+                    },
+                    {
+                    "type": "click_template",
+                    "name": "点击奖励按钮",
+                    "template_path": "Arena/arena_reward_button.png"
+                    },
+                    {
+                    "type": "wait_template",
+                    "name": "等待奖励页面",
+                    "template_path": "Arena/arena_reward_page.png"
+                    },
+                    {
+                    "type": "click_template",
+                    "name": "领取奖励",
+                    "template_path": "Arena/arena_collect_reward_button.png"
+                    },
+                    {
+                    "type": "action",
+                    "name": "关闭奖励页面",
+                    "action": "close_popup",
+                    "params": {
+                        "popup_templates": [
+                            "reward_indicator.png"
+                        ],
+                        "close_buttons": [
+                            "reward_button.png"
+                        ]
+                    }
+                    }
+                ]
+                },
+                {
+                "type": "action",
+                "name": "无奖励时的处理",
+                "action": "log_message",
+                "params": {
+                    "message": "竞技场无可收取奖励"
+                }
+                }
+            ]
+            },
+            {
+            "type": "click_template",
+            "name": "返回主页面",
+            "template_path": "back_to_main_button.png"
+            }
+        ]
+        }
+    }
+    }
+}

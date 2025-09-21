@@ -1,0 +1,10 @@
+{
+  "window": {
+    "title": "游戏窗口",
+    "check_interval": 1.0
+  },
+  "template_dir": "templates",
+  "log_level": "INFO",
+  "execution_interval": 300.0,
+  "max_retries": 3
+}

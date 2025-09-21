@@ -1,0 +1,104 @@
+{
+    "name": "模拟室战斗",
+    "type": "behavior_tree",
+    "description": "模拟室战斗任务，包含等待战斗结束",
+    "enabled": true,
+    "timeout": 600.0,
+    "parameters": {
+    "behavior_tree": {
+        "name": "模拟室战斗行为树", 
+        "root": {
+        "type": "sequence",
+        "name": "模拟室战斗流程",
+        "children": [
+            {
+            "type": "wait_template",
+            "name": "确认在主页面",
+            "template_path": "main_menu_indicator.png"
+            },
+            {
+            "type": "click_template",
+            "name": "点击方舟",
+            "template_path": "ark.png"
+            },
+            {
+            "type": "wait_template",
+            "name": "等待方舟页面",
+            "template_path": "ark_indicator.png"
+            },
+            {
+            "type": "click_template",
+            "name": "点击模拟室按钮",
+            "template_path": "Simulator/simulator_button.png"
+            },
+            {
+            "type": "wait_template",
+            "name": "等待模拟室页面",
+            "template_path": "Simulator/simulator_page_indicator.png"
+            },
+            {
+            "type": "click_template",
+            "name": "点击开始模拟",
+            "template_path": "Simulator/simulator_start.png"
+            },
+            {
+            "type": "wait_template",
+            "name": "等待模拟页面",
+            "template_path": "Simulator/simulator_selection_page.png"
+            },
+            {
+            "type": "click_template",
+            "name": "选择快速模拟",
+            "template_path": "Simulator/quick_simulate.png"
+            },
+            {
+            "type": "wait_template",
+            "name": "等待增益效果页面",
+            "template_path": "Simulator/simulator_benefit_page.png"
+            },
+            {
+            "type": "click_template",
+            "name": "跳过增益效果选择",
+            "template_path": "Simulator/skip_benefit.png"
+            },
+            {
+            "type": "wait_template",
+            "name": "进入战斗准备页面",
+            "template_path": "Simulator/battle_prepare_indicator.png"
+            },
+            {
+            "type": "click_template",
+            "name": "进入战斗",
+            "template_path": "Simulator/enter_battle.png"
+            },
+            {
+            "type": "timeout",
+            "name": "战斗超时控制",
+            "timeout": 300.0,
+            "child": {
+                "type": "selector",
+                "name": "等待战斗结束",
+                "children": [
+                {
+                    "type": "wait_template",
+                    "name": "等待结算界面",
+                    "template_path": "battle_end.png"
+                }
+                ]
+            }
+            },
+            {
+            "type": "click_template",
+            "name": "点击返回按钮",
+            "template_path": "back_to_main_button.png"
+            },
+            {
+            "type": "wait_template",
+            "name": "确认返回主页面",
+            "template_path": "main_menu_indicator.png"
+            }
+        ]
+        }
+    }
+    }
+}

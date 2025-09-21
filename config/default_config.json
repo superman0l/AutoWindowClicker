@@ -1,0 +1,24 @@
+{
+  "window": {
+    "title": "游戏窗口",
+    "check_interval": 1.0
+  },
+  "tasks": [
+    {
+      "name": "基础点击任务",
+      "enabled": false,
+      "timeout": 60.0,
+      "parameters": {
+        "type": "template_click",
+        "description": "基础模板点击任务",
+        "template_path": "button.png",
+        "threshold": 0.85,
+        "max_attempts": 3
+      }
+    }
+  ],
+  "template_dir": "templates",
+  "log_level": "INFO",
+  "execution_interval": 300.0,
+  "max_retries": 3
+}

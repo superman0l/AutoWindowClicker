@@ -1,0 +1,80 @@
+{
+    "name": "社交点数",
+    "type": "behavior_tree",
+    "description": "收集社交点数奖励，从主页面到社交页面进行点数收集",
+    "enabled": true,
+    "timeout": 120.0,
+    "parameters": {
+        "behavior_tree": {
+            "name": "社交点数行为树",
+            "root": {
+                "type": "sequence",
+                "name": "社交点数收集流程",
+                "children": [
+                    {
+                        "type": "wait_template",
+                        "name": "确认在主页面",
+                        "template_path": "main_menu_indicator.png",
+                        "timeout": 10.0,
+                        "description": "确认当前在主页面"
+                    },
+                    {
+                        "type": "click_template",
+                        "name": "点击社交按钮",
+                        "template_path": "Social/social_button.png",
+                        "max_attempts": 3,
+                        "description": "点击主页面的社交按钮"
+                    },
+                    {
+                        "type": "wait_template",
+                        "name": "等待社交页面加载",
+                        "template_path": "Social/social_page_indicator.png",
+                        "timeout": 15.0,
+                        "description": "等待进入社交页面"
+                    },
+                    {
+                        "type": "click_template",
+                        "name": "点击收取点数按钮",
+                        "template_path": "Social/collect_social_points_button.png",
+                        "max_attempts": 3,
+                        "description": "点击收取社交点数按钮"
+                    },
+                    {
+                        "type": "action",
+                        "name": "关闭弹窗",
+                        "action": "close_popup",
+                        "params": {
+                            "popup_templates": [
+                                "Social/info_indicator.png"
+                            ],
+                            "close_buttons": [
+                                "Social/info_confirm.png"
+                            ]
+                        }
+                    },
+                    {
+                        "type": "wait_template",
+                        "name": "等待操作完成",
+                        "template_path": "Social/social_page_indicator.png",
+                        "timeout": 5.0,
+                        "description": "等待返回社交页面"
+                    },
+                    {
+                        "type": "click_template",
+                        "name": "关闭社交页面",
+                        "template_path": "back_to_main_button.png",
+                        "max_attempts": 2,
+                        "description": "点击返回按钮关闭社交页面"
+                    },
+                    {
+                        "type": "wait_template",
+                        "name": "确认返回主页面",
+                        "template_path": "main_menu_indicator.png",
+                        "timeout": 10.0,
+                        "description": "确认已返回主页面"
+                    }
+                ]
+            }
+        }
+    }
+}

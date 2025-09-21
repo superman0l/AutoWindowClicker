@@ -1,0 +1,140 @@
+{
+    "name": "派遣任务",
+    "type": "behavior_tree",
+    "description": "派遣任务，包含复杂的条件判断和分支逻辑",
+    "enabled": true,
+    "timeout": 300.0,
+    "parameters": {
+    "behavior_tree": {
+        "name": "派遣任务行为树",
+        "root": {
+        "type": "sequence",
+        "name": "派遣任务主流程",
+        "children": [
+            {
+            "type": "wait_template",
+            "name": "确认在主页面",
+            "template_path": "main_menu_indicator.png"
+            },
+            {
+            "type": "click_template",
+            "name": "点击前哨基地",
+            "template_path": "outpost_base.png"
+            },
+            {
+            "type": "wait_template",
+            "name": "等待前哨基地页面",
+            "template_path": "outpost_base_indicator.png"
+            },
+            {
+            "type": "click_template",
+            "name": "点击派遣按钮",
+            "template_path": "Dispatch/dispatch_button.png"
+            },
+            {
+            "type": "wait_template",
+            "name": "等待派遣页面",
+            "template_path": "Dispatch/dispatch_page_indicator.png"
+            },
+            {
+            "type": "selector",
+            "name": "派遣状态处理",
+            "children": [
+                {
+                "type": "sequence",
+                "name": "有完成的派遣",
+                "children": [
+                    {
+                    "type": "condition",
+                    "name": "识别完成的派遣",
+                    "condition": "template_exists",
+                    "params": {
+                        "template_path": "Dispatch/dispatch_collect_button.png"
+                    }
+                    },
+                    {
+                    "type": "click_template",
+                    "name": "收取派遣奖励",
+                    "template_path": "Dispatch/dispatch_collect_button.png"
+                    },
+                    {
+                    "type": "action",
+                    "name": "关闭奖励页面",
+                    "action": "close_popup",
+                    "params": {
+                        "popup_templates": [
+                            "reward_indicator.png"
+                        ],
+                        "close_buttons": [
+                            "reward_button.png"
+                        ]
+                    }
+                    }
+                ]
+                },
+                {
+                "type": "sequence",
+                "name": "需要新派遣",
+                "children": [
+                    {
+                    "type": "condition",
+                    "name": "识别可派遣",
+                    "condition": "template_exists",
+                    "params": {
+                        "template_path": "Dispatch/dispatch_available_button.png"
+                    }
+                    },
+                    {
+                    "type": "click_template",
+                    "name": "点击派遣位置",
+                    "template_path": "Dispatch/dispatch_available_button.png"
+                    },
+                    {
+                    "type": "wait_template",
+                    "name": "等待派遣选择页面",
+                    "template_path": "Dispatch/dispatch_all_page.png"
+                    },
+                    {
+                    "type": "click_template",
+                    "name": "确认派遣",
+                    "template_path": "Dispatch/dispatch_confirm_button.png"
+                    }
+                ]
+                }
+            ]
+            },
+            {
+            "type": "selector",
+            "name": "检查和退出",
+            "children": [
+                {
+                "type": "sequence",
+                "name": "检查",
+                "children": [
+                    {
+                    "type": "condition",
+                    "name": "检查没有可执行操作",
+                    "condition": "template_exists",
+                    "params": {
+                        "template_path": "Despatch/dispatch_none.png"
+                    }
+                    },
+                    {
+                    "type": "click_template",
+                    "name": "关闭派遣页",
+                    "template_path": "Despatch/dispatch_back.png"
+                    }
+                ]
+                }
+            ]
+            },
+            {
+            "type": "click_template",
+            "name": "返回主页面",
+            "template_path": "back_to_main_button.png"
+            }
+        ]
+        }
+    }
+    }
+}

@@ -1,0 +1,182 @@
+{
+  "name": "基地挂机奖励",
+  "type": "behavior_tree",
+  "description": "基地挂机奖励收集任务",
+  "enabled": true,
+  "timeout": 300.0,
+  "parameters": {
+    "behavior_tree": {
+      "name": "基地挂机奖励行为树",
+      "root": {
+        "type": "sequence",
+        "name": "基地挂机奖励主流程",
+        "children": [
+          {
+            "type": "wait_template",
+            "name": "确认在主页面",
+            "template_path": "main_menu_indicator.png"
+          },
+          {
+            "type": "selector",
+            "name": "寻找基地挂机按钮",
+            "children": [
+              {
+                "type": "click_template",
+                "name": "点击样式1按钮",
+                "template_path": "BaseDefense/base_reward_button_style1.png"
+              },
+              {
+                "type": "click_template",
+                "name": "点击样式2按钮", 
+                "template_path": "BaseDefense/base_reward_button_style2.png"
+              }
+            ]
+          },
+          {
+            "type": "wait_template",
+            "name": "等待基地页面",
+            "template_path": "BaseDefense/base_page_indicator.png"
+          },
+          {
+            "type": "click_template",
+            "name": "点击进入子页面",
+            "template_path": "BaseDefense/base_clear_button.png"
+          },
+          {
+            "type": "wait_template",
+            "name": "等待子页面",
+            "template_path": "BaseDefense/base_clear_indicator.png"
+          },
+          {
+            "type": "sequence",
+            "name": "子任务1-循环识别和收集",
+            "children": [
+              {
+                "type": "while",
+                "name": "当有可歼灭次数时循环处理",
+                "condition": "template_exists",
+                "condition_params": {
+                  "template_path": "BaseDefense/base_clear_available.png",
+                  "threshold": 0.85
+                },
+                "child": {
+                  "type": "sequence",
+                  "name": "单次歼灭流程",
+                  "children": [
+                    {
+                      "type": "click_template",
+                      "name": "点击按钮领取奖励：进行歼灭",
+                      "template_path": "BaseDefense/base_clear_exec.png"
+                    },
+                    {
+                      "type": "action",
+                      "name": "关闭奖励页面",
+                      "action": "close_popup",
+                      "params": {
+                        "popup_templates": [
+                          "reward_indicator.png"
+                        ],
+                        "close_buttons": [
+                          "reward_button.png"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "action",
+                      "name": "等待处理完成",
+                      "action": "log_message",
+                      "params": {
+                        "message": "完成一次歼灭，检查是否还有剩余次数"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "click_template",
+            "name": "返回上一页面",
+            "template_path": "BaseDefense/base_clear_back.png"
+          },
+          {
+            "type": "wait_template",
+            "name": "确保回到基地页面",
+            "template_path": "BaseDefense/base_page_indicator.png"
+          },
+          {
+            "type": "sequence",
+            "name": "子任务2-收集其他奖励",
+            "children": [
+              {
+                "type": "click_template",
+                "name": "点击领取按钮",
+                "template_path": "BaseDefense/base_collect_button.png"
+              },
+              {
+                "type": "selector",
+                "name": "处理可能的额外奖励层",
+                "children": [
+                    {
+                    "type": "sequence",
+                    "name": "有升级时先关闭额外层",
+                    "children": [
+                        {
+                        "type": "condition",
+                        "name": "检查是否有升级奖励层",
+                        "condition": "template_exists",
+                        "params": {
+                            "template_path": "reward_levelup_indicator.png"
+                        }
+                        },
+                        {
+                        "type": "action",
+                        "name": "关闭升级奖励层",
+                        "action": "close_popup",
+                        "params": {
+                            "popup_templates": [
+                            "reward_levelup_indicator.png"
+                            ],
+                            "close_buttons": [
+                            "extra_reward_ok_button.png",
+                            "extra_reward_close_button.png"
+                            ]
+                        }
+                        }
+                    ]
+                    },
+                    {
+                    "type": "action",
+                    "name": "无额外奖励层",
+                    "action": "log_message",
+                    "params": {
+                        "message": "无升级，直接处理基础奖励页面"
+                    }
+                    }
+                ]
+              },
+              {
+                "type": "action",
+                "name": "关闭奖励页面",
+                "action": "close_popup",
+                "params": {
+                    "popup_templates": [
+                        "reward_indicator.png"
+                    ],
+                    "close_buttons": [
+                        "reward_button.png"
+                    ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "click_template",
+            "name": "返回主页面",
+            "template_path": "BaseDefense/base_clear_back.png"
+          }
+        ]
+      }
+    }
+  }
+}
